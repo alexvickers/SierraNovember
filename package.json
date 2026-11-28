@@ -41,7 +41,7 @@
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1"
   },
   "engines": {
-    "node": "20.20.2"
+    "node": ">=22"
   },
   "repository": {
     "type": "git",
