@@ -21,6 +21,18 @@ const buttonStyle = {
   },
 };
 
+const FALLBACK_BG = "#6c757d";
+
+const textColorFor = (hex) => {
+  const n = parseInt(hex.slice(1), 16);
+  const [r, g, b] = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => {
+    const c = v / 255;
+    return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  const luminance = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  return luminance > 0.2 ? "#1d1d1d" : "#ffffff";
+};
+
 const PortfolioPage = () => {
   const { title: siteTitle } = useSiteMetadata();
 
@@ -51,22 +63,22 @@ const PortfolioPage = () => {
                     <div className="mb-3 d-flex flex-wrap">
                       {project.tags.map((tag, i) => {
                         const meta = tagMetaMap[tag.toLowerCase()];
-                        const color = meta?.color || "secondary";
-                        const backgroundStyle = customColors[color]
-                          ? { backgroundColor: customColors[color] }
-                          : {};
+                        const bg = customColors[meta?.color] ?? FALLBACK_BG;
 
                         return (
                           <span
                             key={i}
-                            className={`badge bg-${color} me-2 mb-2 d-inline-flex align-items-center badge-fade-in`}
+                            className="tag me-2 mb-2 badge-fade-in"
                             style={{
-                              ...backgroundStyle,
+                              "--tag-bg": bg,
+                              "--tag-fg": textColorFor(bg),
                               "--animation-delay": `${i * 0.1}s`,
                             }}
                           >
                             {meta?.icon && (
-                              <span className="me-1">{meta.icon}</span>
+                              <span className="me-1 d-inline-flex">
+                                {meta.icon}
+                              </span>
                             )}
                             {tag}
                           </span>

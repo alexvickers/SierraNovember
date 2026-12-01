@@ -26,23 +26,24 @@ import {
 export const tagMetaMap = {
   ajax: { icon: <FaExchangeAlt />, color: "teal" },
   bootstrap: { icon: <FaBootstrap />, color: "secondary" },
+  claude: { icon: <SiClaude />, color: "claude" },
   gatsby: { icon: <SiGatsby />, color: "purple" },
   graphql: { icon: <SiGraphql />, color: "pink" },
   javascript: { icon: <SiJavascript />, color: "yellow" },
   jquery: { icon: <SiJquery />, color: "darkBlue" },
   nextjs: { icon: <SiNextdotjs />, color: "gray" },
   php: { icon: <FaPhp />, color: "lightPurple" },
+  pwa: { icon: <SiPwa />, color: "pwa" },
   react: { icon: <FaReact />, color: "primary" },
+  reactjs: { icon: <FaReact />, color: "primary" }, // alias, in case project data uses "reactjs"
   rest: { icon: <FaCogs />, color: "rest" },
   sass: { icon: <FaSass />, color: "sass" },
-  tailwind: { icon: <SiTailwindcss />, color: "info" },
+  tailwind: { icon: <SiTailwindcss />, color: "tailwind" },
   typescript: { icon: <SiTypescript />, color: "ts" },
+  vercel: { icon: <SiVercel />, color: "gray" },
   wordpress: { icon: <FaWordpress />, color: "blue" },
   postcss: { icon: <SiPostcss />, color: "postcss" },
-  css: { icon: <FaCss3Alt />, color: "css"  },
-  pwa: { icon: <SiPwa />, color: "pwa" },
-  vercel: { icon: <SiVercel />, color: "gray" },
-  claude: { icon: <SiClaude />, color: "claude" },
+  css: { icon: <FaCss3Alt />, color: "css" },
 };
 
 export const customColors = {
@@ -63,4 +64,7 @@ export const customColors = {
   ts: "#719af4",
   pwa: "#8a5cf5",
   claude: "#d97757",
+  primary: "#0d6efd",
+  secondary: "#6c757d",
+  info: "#0dcaf0",
 };
