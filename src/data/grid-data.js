@@ -425,6 +425,30 @@ export const gridData = [
     image: "gsybe-3.jpg",
     location: "Audio",
     date: "2026-11-23"
+  },
+  {
+    title: "Sefosse",
+    image: "sefosse-1.jpg",
+    location: "Desgosto",
+    date: "2026-12-18"
+  },
+  {
+    title: "Sefosse",
+    image: "sefosse-2.jpg",
+    location: "Desgosto",
+    date: "2026-12-18"
+  },
+  {
+    title: "Ludovic",
+    image: "ludovic-1.jpg",
+    location: "Desgosto",
+    date: "2026-12-18"
+  },
+  {
+    title: "Ludovic",
+    image: "ludovic-1.jpg",
+    location: "Desgosto",
+    date: "2026-12-18"
   }
 ];
 
