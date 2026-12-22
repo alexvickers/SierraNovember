@@ -446,7 +446,7 @@ export const gridData = [
   },
   {
     title: "Ludovic",
-    image: "ludovic-1.jpg",
+    image: "ludovic-2.jpg",
     location: "Desgosto",
     date: "2026-12-18"
   }
