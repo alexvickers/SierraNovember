@@ -77,11 +77,11 @@ const portfolioData = [
   {
     title: "Under Floripa",
     description:
-      "I designed and built Under Floripa, an independent music and culture website, with a custom WordPress theme from scratch. I developed custom plugins, most notably a tool for managing local concert listings, and optimized the site for performance and scalability. I also handle content strategy, feature planning, and maintenance, and write music reviews and editorial features, bridging digital expertise with creative storytelling.",
+      "I designed and built Under Floripa, an independent music and culture website, with a custom WordPress theme and plugins. These include a concert agenda that uses AI to import events from ten ticketing sites, and an AI proofreader tuned to our house style. I also lead content strategy and maintenance, and write reviews and features.",
     image: underImage,
     link: "https://underfloripa.com.br/",
     github: "https://github.com/alexvickers/underfloripa",
-    tags: ["wordpress", "javascript", "php", "rest", "sass"],
+    tags: ["wordpress", "javascript", "php", "rest", "sass", "claude"],
   },
   {
     title: "Sierra November",
