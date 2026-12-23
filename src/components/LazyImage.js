@@ -1,7 +1,7 @@
 import * as React from "react";
-import { GatsbyImage, getImage } from "gatsby-plugin-image";
+import { GatsbyImage } from "gatsby-plugin-image";
 
-const LazyImage = ({ imageSharp, alt, onClick }) => {
+const LazyImage = ({ image, alt, onClick }) => {
   const [isVisible, setIsVisible] = React.useState(false);
   const ref = React.useRef();
 
@@ -23,13 +23,11 @@ const LazyImage = ({ imageSharp, alt, onClick }) => {
     return () => observer.disconnect();
   }, []);
 
-  const gatsbyImage = getImage(imageSharp);
-
   return (
     <div ref={ref}>
       {isVisible && (
         <GatsbyImage
-          image={gatsbyImage}
+          image={image}
           alt={alt}
           style={{ display: "block", cursor: "pointer" }}
           onClick={onClick}

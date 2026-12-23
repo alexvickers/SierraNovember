@@ -50,11 +50,7 @@ const PortfolioPage = () => {
             <div className="col-12" key={index}>
               <div className="card h-100 flex-md-row" style={cardStyle}>
                 <div className="col-lg-5 h-100">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="portfolio-image rounded-start object-fit-cover"
-                  />
+                  {project.image}
                 </div>
                 <div className="col-lg-7 d-flex flex-column p-4">
                   <div className="card-body d-flex flex-column h-100">

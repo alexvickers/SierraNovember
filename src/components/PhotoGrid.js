@@ -35,6 +35,21 @@ const formatDateWithOrdinal = (dateStr) => {
   return `${month} ${day}${getOrdinal(day)}, ${year}`;
 };
 
+// How wide a photo is shown at each breakpoint in photo-grid.scss, so the
+// browser can pick a small enough file. Featured photos span two columns.
+const GRID_SIZES =
+  "(max-width: 600px) 100vw, (max-width: 768px) 50vw, (max-width: 992px) 33vw, (max-width: 1200px) 25vw, 240px";
+const FEATURED_SIZES =
+  "(max-width: 600px) 100vw, (max-width: 768px) 50vw, (max-width: 992px) 66vw, (max-width: 1200px) 50vw, 504px";
+
+const withSizes = (image, sizes) => ({
+  ...image,
+  images: {
+    fallback: { ...image.images.fallback, sizes },
+    sources: image.images.sources.map((source) => ({ ...source, sizes })),
+  },
+});
+
 const PhotoGrid = () => {
   const data = useStaticQuery(graphql`
     query ConcertImagesQuery {
@@ -138,7 +153,13 @@ const PhotoGrid = () => {
                     display: "block",
                   }}
                 >
-                  <LazyImage imageSharp={imageSharp} alt={alt} />
+                  <LazyImage
+                    image={withSizes(
+                      gatsbyImage,
+                      isFeatured ? FEATURED_SIZES : GRID_SIZES
+                    )}
+                    alt={alt}
+                  />
                 </button>
 
                 <div className="caption">
