@@ -13,7 +13,12 @@ const ImageMe = () => {
     }
   `)
 
-  return <GatsbyImage image={data.file.childImageSharp.gatsbyImageData} />
+  return (
+    <GatsbyImage
+      image={data.file.childImageSharp.gatsbyImageData}
+      alt="Alexandre Aimbiré"
+    />
+  )
 }
 
 export default ImageMe

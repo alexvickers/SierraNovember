@@ -2,7 +2,7 @@ import * as React from "react";
 import { GatsbyImage } from "gatsby-plugin-image";
 import { motion, AnimatePresence } from "framer-motion";
 
-const Modal = ({ image, onClose }) => {
+const Modal = ({ image, alt, onClose }) => {
   React.useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === "Escape") {
@@ -53,7 +53,7 @@ const Modal = ({ image, onClose }) => {
         >
           <GatsbyImage
             image={image}
-            alt="Modal image"
+            alt={alt}
             style={{
               maxWidth: "100%",
               maxHeight: "100%",

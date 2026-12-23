@@ -1,7 +1,7 @@
 import * as React from "react";
 import { GatsbyImage, getImage } from "gatsby-plugin-image";
 
-const LazyImage = ({ imageSharp, title, onClick }) => {
+const LazyImage = ({ imageSharp, alt, onClick }) => {
   const [isVisible, setIsVisible] = React.useState(false);
   const ref = React.useRef();
 
@@ -30,7 +30,7 @@ const LazyImage = ({ imageSharp, title, onClick }) => {
       {isVisible && (
         <GatsbyImage
           image={gatsbyImage}
-          alt={title}
+          alt={alt}
           style={{ display: "block", cursor: "pointer" }}
           onClick={onClick}
         />

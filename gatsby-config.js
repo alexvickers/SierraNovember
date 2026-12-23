@@ -8,7 +8,15 @@ module.exports = {
     lang: `en`,
   },
   plugins: [
-    `gatsby-plugin-sass`,
+    {
+      resolve: `gatsby-plugin-sass`,
+      options: {
+        // Without this, Sass starts the compiled CSS with a byte order mark. The
+        // Google Fonts import is then moved above it, and the stray character
+        // breaks the next rule: Bootstrap's :root block of CSS variables.
+        sassOptions: { charset: false },
+      },
+    },
     {
       resolve: `gatsby-source-filesystem`,
       options: {
@@ -26,12 +34,7 @@ module.exports = {
     `gatsby-plugin-image`,
     `gatsby-plugin-sharp`,
     `gatsby-transformer-sharp`,
-    {
-      resolve: `gatsby-plugin-sitemap`,
-      options: {
-        output: `/sitemap.xml`,
-      },
-    },
+    `gatsby-plugin-sitemap`,
     {
       resolve: `gatsby-plugin-robots-txt`,
       options: {

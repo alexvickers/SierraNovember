@@ -2,6 +2,7 @@ import * as React from "react";
 import Layout from "../components/Layout";
 import AboutIntro from "../components/AboutIntro";
 import Extras from "../components/Extras";
+import AboutContact from "../components/AboutContact";
 import { SeoHead } from "../components/SEOHead";
 import { useSiteMetadata } from "../hooks/useSiteMetadata";
 
@@ -12,6 +13,7 @@ const AboutPage = () => {
     <Layout siteTitle={siteTitle} pageTitle="About Me">
       <AboutIntro />
       <Extras />
+      <AboutContact />
     </Layout>
   );
 };
