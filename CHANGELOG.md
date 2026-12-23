@@ -8,6 +8,7 @@ The site is published on every merge into `main`, so changes are grouped by mont
 
 ### Added
 
+- Teaching page about English lessons, with examples that get marked up with a pen. It is linked from the menu and the About page.
 - Project documentation: a full README, this changelog and `CLAUDE.md`.
 - Concert photos: Ludovic and Sefosse.
 - Portfolio tags pick light or dark text based on their background color.

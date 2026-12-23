@@ -46,6 +46,7 @@ const extrasData = [
         title: "Speaking in Tongues",
         description:
           "I speak English, Portuguese, Spanish, French and Italian, and I've dabbled in German and Dutch. I also teach English to fellow developers.",
+        link: { to: "/teaching", label: "See how I teach" },
       },
       {
         title: "Found a Job (in Code)",
