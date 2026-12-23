@@ -6,7 +6,6 @@ import {
   FaCode,
   FaPenFancy,
   FaCameraRetro,
-  FaHeart,
 } from "react-icons/fa";
 
 const extrasData = [
@@ -51,12 +50,6 @@ const extrasData = [
     description:
       "I'm rarely without a camera in hand (or phone at the ready). From São Paulo street corners to concert pits, I love capturing moments that tell their own story. Photography is how I slow down, frame the chaos, and notice the beauty hiding in everyday life.",
     icon: FaCameraRetro,
-  },
-  {
-    label: "Stay Up Late (Family)",
-    description:
-      "I'm married and the proud dad of a daughter, who's learning guitar just like her old man. Sharing music, movies, and stories with her keeps me grounded — and reminds me that creativity isn't just about personal expression, but about what you pass on.",
-    icon: FaHeart,
   },
 ];
 
