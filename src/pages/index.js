@@ -4,7 +4,6 @@ import ImageMe from "../components/ImageMe";
 import Layout from "../components/Layout";
 import Age from "../components/age";
 import { SeoHead } from "../components/SEOHead";
-import IconList from "../components/IconList";
 import HomeHeader from "../components/HomeHeader";
 import { useSiteMetadata } from "../hooks/useSiteMetadata";
 
@@ -39,20 +38,22 @@ const IndexPage = () => {
               a record.
             </p>
             <p>
-              Take a look at my{" "}
+              I teach English to one person at a time, with no textbook in
+              sight. I also spent over a decade building websites, so if your
+              English mostly happens in standups and pull requests, I’ve been
+              there. Some of that work is still in my{" "}
               <Link to="/portfolio" title="Portfolio" className="text-white">
                 portfolio
-              </Link>{" "}
-              for a selection of the projects I’ve worked on, or if you want to
-              know what makes me tick, there's also{" "}
+              </Link>
+              , and if you want to know what makes me tick, there's{" "}
               <Link to="/about" title="About Me" className="text-white">
                 a page for that
-              </Link>
-              !<br /> I’ll be updating this site regularly, so keep an eye out
-              for new stuff!
+              </Link>{" "}
+              too.
             </p>
-            <p>Here’s a quick rundown of some of the tech I’ve worked with:</p>
-            <IconList />
+            <Link to="/teaching" className="pen-button">
+              See how I teach
+            </Link>
           </div>
         </div>
       </div>
@@ -64,7 +65,7 @@ export default IndexPage;
 
 export const Head = () => (
   <SeoHead
-    pageTitle="Hello! I'm Alexandre Aimbiré — Developer, Educator & Vinyl Addict"
+    pageTitle="Hello! I'm Alexandre Aimbiré — English Teacher & Vinyl Addict"
     pageUrl={`https://www.sierranovember.com.br`}
     bodyClass="index"
   />

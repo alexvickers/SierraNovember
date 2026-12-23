@@ -6,14 +6,16 @@
 @use "components/header";
 @use "components/footer";
 @use "components/photo-grid";
+@use "components/pen";
 
 // Pages
 @use "pages/portfolio";
 @use "pages/about";
+@use "pages/teaching";
 
 // External Fonts
 // This import relies on `charset: false` in gatsby-config.js. See the note there.
-@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Covered+By+Your+Grace&display=swap");
 
 // Base Styles
 body {
@@ -56,14 +58,6 @@ body.index main .avatar {
   .gatsby-image-wrapper,
   .gatsby-image-wrapper img {
     border-radius: 50%;
-  }
-}
-
-body.index main .icons {
-  flex-wrap: wrap;
-
-  @media (min-width: 1200px) {
-    justify-content: center;
   }
 }
 

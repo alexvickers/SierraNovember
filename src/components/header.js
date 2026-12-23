@@ -4,6 +4,7 @@ import {
   FaLaptopCode,
   FaRegAddressCard,
   FaCameraRetro,
+  FaPen,
   FaBars,
 } from "react-icons/fa";
 import { PiMountainsFill } from "react-icons/pi";
@@ -46,19 +47,19 @@ const Header = ({ siteTitle }) => {
         </div>
 
         <div
-          className={`menu col-12 col-lg-4 ${
+          className={`menu col-12 col-lg-6 ${
             menuOpen ? "open" : ""
           } `}
         >
           <ul className="d-lg-flex gap-3 p-0 mb-0 mt-3 mt-lg-0">
             <li>
               <Link
-                to="/portfolio"
-                title="Portfolio"
-                className="text-decoration-none d-flex align-items-center gap-2 text-white portfolio-link"
+                to="/teaching"
+                title="Teaching"
+                className="text-decoration-none d-flex align-items-center gap-2 text-white teaching-link"
               >
-                <FaLaptopCode size={24} />
-                Portfolio
+                <FaPen size={22} />
+                Teaching
               </Link>
             </li>
             <li>
@@ -69,6 +70,16 @@ const Header = ({ siteTitle }) => {
               >
                 <FaCameraRetro size={24} />
                 Photography
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/portfolio"
+                title="Portfolio"
+                className="text-decoration-none d-flex align-items-center gap-2 text-white portfolio-link"
+              >
+                <FaLaptopCode size={24} />
+                Portfolio
               </Link>
             </li>
             <li>
@@ -84,7 +95,7 @@ const Header = ({ siteTitle }) => {
           </ul>
         </div>
 
-        <div className="col-lg-7 col-12 d-flex justify-content-lg-end justify-content-center mt-3 mt-lg-0 gap-3">
+        <div className="col-lg-5 col-12 d-flex justify-content-lg-end justify-content-center mt-3 mt-lg-0 gap-3">
           {socialLinks.map(({ icon: Icon, url, title, color }, index) => (
             <a
               key={index}

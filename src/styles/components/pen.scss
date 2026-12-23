@@ -1,0 +1,50 @@
+@use "../pen" as *;
+@use "../variables";
+
+// Marks, as rendered by MarkedText.js
+del,
+.underlined {
+  text-decoration: none;
+  background: stroke(variables.$pen-yellow) no-repeat 0 60% / 100% 0.3em;
+}
+
+.underlined {
+  background-position: 0 100%;
+}
+
+ins {
+  display: inline-block;
+  color: variables.$pen-yellow;
+  font-family: "Covered By Your Grace", cursive;
+  font-weight: 400;
+  font-size: 1.15em;
+  line-height: 0.9;
+  word-spacing: -0.2em;
+  text-decoration: none;
+  transform: rotate(-2deg);
+}
+
+.pen-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: variables.$pen-yellow;
+  color: variables.$greyish;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  svg {
+    margin-right: 0.25em;
+    vertical-align: -0.125em;
+  }
+
+  &:hover {
+    background-color: variables.$white;
+  }
+
+  &:focus-visible {
+    outline: 3px solid variables.$white;
+    outline-offset: 3px;
+  }
+}
