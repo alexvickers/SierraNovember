@@ -1,0 +1,292 @@
+@use "sass:meta";
+@use "sass:string";
+@use "../variables";
+
+$paper: #ffd84a;
+$pen: #1f35c7;
+$ink: variables.$greyish;
+
+// A pen stroke that stretches to the width of the text behind it
+@function stroke($color, $width: 4) {
+  $hex: "%23" + string.slice(meta.inspect($color), 2);
+  @return url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M1 8C30 3 52 9 84 6s62-4 115-1' fill='none' stroke='#{$hex}' stroke-width='#{$width}' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+}
+
+@keyframes penStroke {
+  from {
+    background-size: 0% 0.3em;
+  }
+}
+
+@keyframes penWrite {
+  from {
+    clip-path: inset(-20% 100% -20% 0);
+  }
+  to {
+    clip-path: inset(-20% -5% -20% 0);
+  }
+}
+
+@keyframes noteIn {
+  from {
+    opacity: 0;
+  }
+}
+
+.teaching {
+  h2 {
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.05;
+    text-wrap: balance;
+  }
+
+  // Pen marks
+  del,
+  .underlined {
+    text-decoration: none;
+    background: stroke($paper) no-repeat 0 60% / 100% 0.3em;
+  }
+
+  .underlined {
+    background-position: 0 100%;
+  }
+
+  ins {
+    display: inline-block;
+    color: $paper;
+    font-family: "Covered By Your Grace", cursive;
+    font-weight: 400;
+    font-size: 1.15em;
+    line-height: 0.9;
+    word-spacing: -0.2em;
+    text-decoration: none;
+    transform: rotate(-2deg);
+  }
+
+  // Intro
+  .teaching-intro {
+    padding-top: clamp(2rem, 7vw, 5rem);
+    padding-bottom: clamp(3.5rem, 8vw, 6rem);
+
+    h1 {
+      margin-bottom: 2rem;
+      font-size: clamp(3.25rem, 11vw, 8rem);
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+    }
+
+    // Keep the crossed out words on one line
+    del {
+      display: inline-block;
+      background-image: stroke($paper, 8);
+    }
+
+    ins {
+      letter-spacing: 0;
+    }
+
+    p {
+      max-width: 36em;
+      font-size: 1.35rem;
+      font-weight: 400;
+    }
+  }
+
+  .teaching-button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: $paper;
+    color: $ink;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-decoration: none;
+
+    &:hover {
+      background-color: variables.$white;
+    }
+
+    &:focus-visible {
+      outline: 3px solid variables.$white;
+      outline-offset: 3px;
+    }
+  }
+
+  // Examples
+  .picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.75rem;
+    margin: 1.5rem 0;
+
+    button {
+      padding: 0.35rem 0;
+      border: 0;
+      border-bottom: 3px solid transparent;
+      background: none;
+      color: variables.$white;
+      font-size: 1.2rem;
+      font-weight: 500;
+
+      &:hover {
+        border-color: variables.$white;
+      }
+
+      &[aria-pressed="true"] {
+        border-color: $paper;
+        color: $paper;
+      }
+
+      &:focus-visible {
+        outline: 3px solid variables.$white;
+        outline-offset: 3px;
+      }
+    }
+  }
+
+  .sheet {
+    display: grid;
+    padding: clamp(1.5rem, 5vw, 4rem);
+    background-color: $paper;
+    color: $ink;
+
+    // Room for the longest example, so the page doesn't jump between them
+    @media (min-width: 992px) {
+      min-height: 29rem;
+    }
+
+    > div {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2.5rem;
+    }
+
+    del,
+    .underlined {
+      background-image: stroke($pen);
+    }
+
+    ins {
+      color: $pen;
+    }
+  }
+
+  .sheet-text {
+    max-width: 21em;
+    margin: 0;
+    font-size: clamp(1.8rem, 4.6vw, 3.5rem);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+
+  .sheet-note {
+    max-width: 36em;
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
+
+  // Read the sentence first, then the pen comes in
+  @media (prefers-reduced-motion: no-preference) {
+    .is-writing {
+      del,
+      .underlined {
+        animation: penStroke 0.5s 0.9s ease-out backwards;
+      }
+
+      ins {
+        animation: penWrite 0.6s 1.4s ease-out backwards;
+      }
+
+      .sheet-note {
+        animation: noteIn 0.4s 2s backwards;
+      }
+    }
+  }
+
+  // Subjects
+  .teaching-subjects {
+    padding-top: clamp(4rem, 9vw, 7rem);
+    padding-bottom: clamp(4rem, 9vw, 7rem);
+  }
+
+  .subject {
+    display: grid;
+    gap: 0.75rem;
+
+    + .subject {
+      margin-top: 3rem;
+    }
+
+    @media (min-width: 992px) {
+      grid-template-columns: 5fr 7fr;
+      gap: 3rem;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: clamp(2.25rem, 5vw, 3.75rem);
+      line-height: 0.95;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      max-width: 34em;
+      margin: 0;
+      font-size: 1.25rem;
+    }
+  }
+
+  // About the teacher
+  .teaching-me {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+
+    @media (min-width: 768px) {
+      grid-template-columns: 4fr 8fr;
+      gap: 4rem;
+    }
+
+    p {
+      max-width: 34em;
+      font-size: 1.25rem;
+    }
+  }
+
+  .snapshot {
+    max-width: 320px;
+    transform: rotate(-3deg);
+
+    .gatsby-image-wrapper {
+      display: block;
+    }
+  }
+
+  // Contact
+  .teaching-contact {
+    padding-top: clamp(4rem, 9vw, 7rem);
+    padding-bottom: 5rem;
+
+    h2 {
+      font-size: clamp(2.5rem, 7vw, 5rem);
+    }
+
+    p {
+      max-width: 32em;
+      font-size: 1.35rem;
+    }
+
+    a {
+      color: $paper;
+      font-weight: 600;
+      text-underline-offset: 0.2em;
+
+      &:hover {
+        color: variables.$white;
+      }
+    }
+  }
+}
