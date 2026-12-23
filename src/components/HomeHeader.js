@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import MarkedText from "./MarkedText";
 import "../styles/animations/cursor.scss";
 
 const jungleAlternatives = [
@@ -93,10 +94,15 @@ const HomeHeader = () => {
 
   return (
     <h2 className="mb-4">
-      Frontend Developer with a love for building things, living in{" "}
+      <MarkedText
+        text={[{ del: "Frontend Developer", ins: "English teacher" }]}
+      />{" "}
+      living in{" "}
       <span aria-hidden="true">
         {phrase.slice(0, typed)}
-        {showCursor && <span className={`type-cursor${typing ? " is-typing" : ""}`} />}
+        {showCursor && (
+          <span className={`type-cursor${typing ? " is-typing" : ""}`} />
+        )}
       </span>{" "}
       São&nbsp;Paulo, Brazil.
     </h2>

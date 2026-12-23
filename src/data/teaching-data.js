@@ -65,7 +65,7 @@ export const subjects = [
   {
     title: "Work",
     description:
-      "For developers, designers and product people. Standups, code reviews, interviews, presentations, and the Slack message you've rewritten four times. I've been a developer for over a decade, so you won't have to explain what a merge conflict is.",
+      "For developers, designers and product people. Standups, code reviews, interviews, presentations, and the Slack message you've rewritten four times. I spent over a decade as a developer, so you won't have to explain what a merge conflict is.",
   },
   {
     title: "Talk",

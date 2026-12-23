@@ -54,12 +54,12 @@ const Header = ({ siteTitle }) => {
           <ul className="d-lg-flex gap-3 p-0 mb-0 mt-3 mt-lg-0">
             <li>
               <Link
-                to="/portfolio"
-                title="Portfolio"
-                className="text-decoration-none d-flex align-items-center gap-2 text-white portfolio-link"
+                to="/teaching"
+                title="Teaching"
+                className="text-decoration-none d-flex align-items-center gap-2 text-white teaching-link"
               >
-                <FaLaptopCode size={24} />
-                Portfolio
+                <FaPen size={22} />
+                Teaching
               </Link>
             </li>
             <li>
@@ -74,12 +74,12 @@ const Header = ({ siteTitle }) => {
             </li>
             <li>
               <Link
-                to="/teaching"
-                title="Teaching"
-                className="text-decoration-none d-flex align-items-center gap-2 text-white teaching-link"
+                to="/portfolio"
+                title="Portfolio"
+                className="text-decoration-none d-flex align-items-center gap-2 text-white portfolio-link"
               >
-                <FaPen size={22} />
-                Teaching
+                <FaLaptopCode size={24} />
+                Portfolio
               </Link>
             </li>
             <li>

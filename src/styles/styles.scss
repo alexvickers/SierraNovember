@@ -6,6 +6,7 @@
 @use "components/header";
 @use "components/footer";
 @use "components/photo-grid";
+@use "components/pen";
 
 // Pages
 @use "pages/portfolio";
@@ -57,14 +58,6 @@ body.index main .avatar {
   .gatsby-image-wrapper,
   .gatsby-image-wrapper img {
     border-radius: 50%;
-  }
-}
-
-body.index main .icons {
-  flex-wrap: wrap;
-
-  @media (min-width: 1200px) {
-    justify-content: center;
   }
 }
 

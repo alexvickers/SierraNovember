@@ -8,7 +8,7 @@ It is a static site built with [Gatsby](https://www.gatsbyjs.com/) and hosted on
 
 | Page           | What it is                                                      | Source                     |
 | -------------- | --------------------------------------------------------------- | -------------------------- |
-| `/`            | Introduction, animated headline and tech icons                  | `src/pages/index.js`       |
+| `/`            | Introduction and animated headline                              | `src/pages/index.js`       |
 | `/portfolio`   | Selected web projects                                           | `src/pages/portfolio.js`   |
 | `/photography` | Concert photography, with a grid that reshuffles on every visit | `src/pages/photography.js` |
 | `/teaching`    | English lessons, with example corrections                       | `src/pages/teaching.js`    |
@@ -89,7 +89,6 @@ The variable is read at build time, so changing it requires a new build. `.env*`
 | -------------------------------- | ------------------------------- |
 | Homepage text                    | `src/pages/index.js`            |
 | Phrases in the animated headline | `src/components/HomeHeader.js`  |
-| Homepage tech icons              | `src/components/IconList.js`    |
 | About introduction               | `src/components/AboutIntro.js`  |
 | About cards                      | `src/data/extras-data.js`       |
 | Teaching examples and subjects   | `src/data/teaching-data.js`     |
