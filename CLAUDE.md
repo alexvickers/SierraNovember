@@ -31,14 +31,5 @@ Personal website of Alexandre Aimbiré: a static Gatsby 5 / React 18 site in pla
 
 - Node is pinned in both `.nvmrc` and `netlify.toml`. Update them together.
 - `GATSBY_GA_ID` is read at build time. Without it, analytics is silently left out.
-- Gatsby copies files as they are only from a root `static/` folder, which does not exist yet. `src/static/` is not published.
-
-## Known issues
-
-Remove an item once it is fixed.
-
-- `src/static/og-image.jpg` is not published, so the social sharing image in `gatsby-config.js` returns 404.
-- `robots.txt` points to `/sitemap-index.xml`, but the sitemap is at `/sitemap.xml/sitemap-index.xml` because of the `output` option of `gatsby-plugin-sitemap`.
-- Concert photos have no alt text: `PhotoGrid` passes `alt` to `LazyImage`, which reads `title`. `ImageMe` has no `alt` either.
-- The 404 page passes `description` to `SeoHead`, which expects `pageDescription`, so its custom description is ignored.
-- Portfolio tags do not fade in: the animation in `portfolio.scss` targets `.badge`, but the tags now use `.tag`.
+- Files that need a fixed URL, such as the social sharing image `og-image.jpg`, go in the root `static/` folder. Gatsby ignores `src/static/`.
+- `gatsby-plugin-robots-txt` expects the sitemap at `/sitemap-index.xml`. Leave the `output` option of `gatsby-plugin-sitemap` at its default so they match.

@@ -131,7 +131,7 @@ const PhotoGrid = () => {
                   type="button"
                   className="button"
                   aria-label={`View ${title}`}
-                  onClick={() => setModalImage(gatsbyImage)}
+                  onClick={() => setModalImage({ image: gatsbyImage, alt })}
                   style={{
                     all: "unset",
                     cursor: "pointer",
@@ -154,7 +154,11 @@ const PhotoGrid = () => {
         })}
       </div>
 
-      <Modal image={modalImage} onClose={() => setModalImage(null)} />
+      <Modal
+        image={modalImage?.image}
+        alt={modalImage?.alt}
+        onClose={() => setModalImage(null)}
+      />
     </>
   );
 };

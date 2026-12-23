@@ -104,6 +104,7 @@ src/
 ├── hooks/        Site metadata hook
 ├── pages/        One file per page
 └── styles/       Sass, split into components, pages and animations
+static/           Files published as they are, such as the social sharing image
 gatsby-config.js  Site metadata and plugins
 gatsby-ssr.js     Adds the Google Analytics script
 gatsby-browser.js Reports page changes to Google Analytics

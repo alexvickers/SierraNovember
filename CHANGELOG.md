@@ -20,6 +20,11 @@ The site is published on every merge into `main`, so changes are grouped by mont
 
 - Portfolio tag colors.
 - A wrong filename in the photo data.
+- Missing picture in social link previews.
+- Sitemap address, now `/sitemap-index.xml` as `robots.txt` says.
+- Missing alt text on the concert photos and the homepage photo.
+- Description of the 404 page.
+- Fade-in animation of the portfolio tags.
 
 ## 2026-11
 
