@@ -11,7 +11,7 @@ const Extras = () => {
 
           return (
             <div className="col-md-6 mb-4" key={index}>
-              <div className="p-4 h-100 border rounded-3 bg-light card">
+              <div className="p-4 h-100 border rounded-3 card">
                 <h5 className="d-flex align-items-center mb-3">
                   <Icon className="me-2" /> {extra.label}
                 </h5>

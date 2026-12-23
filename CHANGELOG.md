@@ -25,6 +25,7 @@ The site is published on every merge into `main`, so changes are grouped by mont
 - Missing alt text on the concert photos and the homepage photo.
 - Description of the 404 page.
 - Fade-in animation of the portfolio tags.
+- Invisible cards on the About page. Bootstrap's CSS variables were being lost during the build, which affected styles across the site.
 
 ## 2026-11
 

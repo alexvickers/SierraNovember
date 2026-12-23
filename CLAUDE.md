@@ -33,3 +33,4 @@ Personal website of Alexandre Aimbiré: a static Gatsby 5 / React 18 site in pla
 - `GATSBY_GA_ID` is read at build time. Without it, analytics is silently left out.
 - Files that need a fixed URL, such as the social sharing image `og-image.jpg`, go in the root `static/` folder. Gatsby ignores `src/static/`.
 - `gatsby-plugin-robots-txt` expects the sitemap at `/sitemap-index.xml`. Leave the `output` option of `gatsby-plugin-sitemap` at its default so they match.
+- Keep `charset: false` in the `gatsby-plugin-sass` options. Without it, the production CSS loses Bootstrap's `:root` variables with no build error. Changing `sassOptions` alone does not refresh a cached build; edit a Sass file too.
