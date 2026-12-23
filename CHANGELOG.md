@@ -14,6 +14,7 @@ The site is published on every merge into `main`, so changes are grouped by mont
 
 ### Changed
 
+- Redesigned the About page as a record sleeve, with a Side A and Side B tracklist, photos and links.
 - Pinned Node 22.23.5 and npm 10.9.9 for Netlify builds.
 
 ### Fixed

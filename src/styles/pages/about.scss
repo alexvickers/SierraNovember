@@ -1,13 +1,221 @@
 @use "../variables";
 
+$side-a: #ff5c38;
+$side-b: #8db9ff;
+$ink: variables.$greyish;
+
 .about {
+  cite {
+    font-style: italic;
+  }
 
   .lead {
     font-weight: 500;
   }
 
-  .card {
-    background-color: #f1f1f1;
-    color: #333;
+  // Intro: the record half out of its sleeve
+  .about-intro {
+    display: grid;
+    gap: 2.5rem;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+
+    @media (min-width: 992px) {
+      grid-template-columns: 5fr 7fr;
+      gap: 4rem;
+      align-items: center;
+      padding-top: 3rem;
+    }
+  }
+
+  .record {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    padding-right: 22%;
+
+    &:hover .disc {
+      transform: translateX(6%) rotate(120deg);
+    }
+  }
+
+  .sleeve {
+    position: relative;
+    box-shadow: 6px 0 18px rgba(0, 0, 0, 0.55);
+
+    .gatsby-image-wrapper {
+      display: block;
+    }
+  }
+
+  .disc {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+    background: radial-gradient(
+        circle,
+        $ink 0 2%,
+        $side-a 2.4% 23%,
+        #0b0b0b 23.4% 25%,
+        transparent 25.4%
+      ),
+      conic-gradient(
+        from 40deg,
+        transparent 0 8%,
+        rgba(255, 255, 255, 0.16) 13%,
+        transparent 18% 58%,
+        rgba(255, 255, 255, 0.16) 63%,
+        transparent 68%
+      ),
+      repeating-radial-gradient(circle, #0b0b0b 0 2px, #222 3px 4px);
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+  }
+
+  // Back cover: the tracklist
+  .tracklist-title {
+    margin-bottom: 1.5rem;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.05;
+  }
+
+  .tracklist {
+    display: grid;
+
+    @media (min-width: 992px) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .side {
+    padding: 1.5rem;
+    color: $ink;
+
+    @media (min-width: 1200px) {
+      padding: 2.5rem;
+    }
+
+    p {
+      margin-bottom: 0.75rem;
+      font-weight: 400;
+    }
+  }
+
+  .side-a {
+    background-color: $side-a;
+  }
+
+  .side-b {
+    background-color: $side-b;
+  }
+
+  .side-title {
+    margin-bottom: 2rem;
+    font-size: clamp(3.5rem, 9vw, 6.5rem);
+    line-height: 0.85;
+    letter-spacing: -0.03em;
+  }
+
+  .tracks {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .track {
+    display: grid;
+    grid-template-columns: 2.25rem 1fr;
+    padding: 1.25rem 0;
+    border-top: 2px solid $ink;
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+  }
+
+  .track-number {
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.4rem;
+  }
+
+  .track-title {
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+    line-height: 1.4rem;
+  }
+
+  .is-lead .track-title {
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    line-height: 1.05;
+  }
+
+  .track-credits {
+    font-weight: 600;
+  }
+
+  .track-photos {
+    margin: 1rem 0;
+
+    .gatsby-image-wrapper {
+      display: block;
+    }
+
+    figcaption {
+      margin-top: 0.4rem;
+      font-size: 0.875rem;
+    }
+  }
+
+  .photo-set {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+
+    > :first-child {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .track-link {
+    color: inherit;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+
+    &:hover {
+      text-decoration-thickness: 4px;
+    }
+
+    &:focus-visible {
+      outline: 3px solid $ink;
+      outline-offset: 3px;
+    }
+  }
+
+  .about-contact {
+    padding-top: 1rem;
+    padding-bottom: 4rem;
+
+    p {
+      font-size: 1.25rem;
+    }
+
+    a {
+      color: inherit;
+      font-weight: 600;
+      text-underline-offset: 0.2em;
+
+      &:hover {
+        color: $side-a;
+      }
+    }
   }
 }
