@@ -45,14 +45,14 @@ const extrasData = [
       {
         title: "Speaking in Tongues",
         description:
-          "I speak English, Portuguese, Spanish, French and Italian, and I've dabbled in German and Dutch. I also teach English to fellow developers.",
+          "I speak English, Portuguese, Spanish, French and Italian, and I've dabbled in German and Dutch. And I teach English, which is my job now.",
         link: { to: "/teaching", label: "See how I teach" },
       },
       {
         title: "Found a Job (in Code)",
         lead: true,
         description:
-          "I've been a frontend developer for over a decade, building custom WordPress sites, headless CMS projects and design systems. I think of code as Lego blocks: reusable, fun and full of possibility.",
+          "I spent over a decade as a frontend developer, building custom WordPress sites, headless CMS projects and design systems. I think of code as Lego blocks: reusable, fun and full of possibility.",
         credits: ["React", "Next.js", "TypeScript", "WordPress", "PHP", "Sass"],
         link: { to: "/portfolio", label: "See my portfolio" },
       },

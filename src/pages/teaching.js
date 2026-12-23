@@ -1,14 +1,26 @@
 import * as React from "react";
+import { FaWhatsapp } from "react-icons/fa";
 import Layout from "../components/Layout";
 import ImageMe from "../components/ImageMe";
 import MarkedText from "../components/MarkedText";
 import TeachingExamples from "../components/TeachingExamples";
 import { SeoHead } from "../components/SEOHead";
-import { socialLinks } from "../components/socialLinks";
 import { subjects } from "../data/teaching-data";
 import { useSiteMetadata } from "../hooks/useSiteMetadata";
 
-const CONTACTS = ["LinkedIn", "Instagram"];
+// Country code, area code and number, digits only
+const WHATSAPP_NUMBER = "5511946877612";
+
+const WhatsAppLink = ({ children }) => (
+  <a
+    href={`https://wa.me/${WHATSAPP_NUMBER}`}
+    className="pen-button"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <FaWhatsapp aria-hidden="true" /> {children}
+  </a>
+);
 
 const TeachingPage = () => {
   const { title: siteTitle } = useSiteMetadata();
@@ -22,13 +34,11 @@ const TeachingPage = () => {
           />
         </h1>
         <p>
-          I'm Alexandre, a developer who teaches English, one person at a time.
-          There's no textbook. I make the lessons from your job, your taste and
-          whatever is giving you trouble this week.
+          I'm Alexandre, and I teach English to one person at a time. There's no
+          textbook. I make the lessons from your job, your taste and whatever is
+          giving you trouble this week.
         </p>
-        <a href="#say-hello" className="teaching-button">
-          Ask me about lessons
-        </a>
+        <WhatsAppLink>Ask me about lessons</WhatsAppLink>
       </section>
 
       <TeachingExamples />
@@ -58,23 +68,13 @@ const TeachingPage = () => {
         </div>
       </section>
 
-      <section className="container teaching-contact" id="say-hello">
+      <section className="container teaching-contact">
         <h2>So, what would you bring?</h2>
         <p>
           Tell me what you do, what you're into and where English gets in your
-          way. I'm on{" "}
-          {socialLinks
-            .filter(({ title }) => CONTACTS.includes(title))
-            .map(({ title, url }, index) => (
-              <React.Fragment key={title}>
-                {index > 0 && " and "}
-                <a href={url} target="_blank" rel="noopener noreferrer">
-                  {title}
-                </a>
-              </React.Fragment>
-            ))}
-          .
+          way. We'll take it from there.
         </p>
+        <WhatsAppLink>Message me on WhatsApp</WhatsAppLink>
       </section>
     </Layout>
   );

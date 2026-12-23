@@ -1,16 +1,9 @@
-@use "sass:meta";
-@use "sass:string";
+@use "../pen" as *;
 @use "../variables";
 
-$paper: #ffd84a;
+$paper: variables.$pen-yellow;
 $pen: #1f35c7;
 $ink: variables.$greyish;
-
-// A pen stroke that stretches to the width of the text behind it
-@function stroke($color, $width: 4) {
-  $hex: "%23" + string.slice(meta.inspect($color), 2);
-  @return url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M1 8C30 3 52 9 84 6s62-4 115-1' fill='none' stroke='#{$hex}' stroke-width='#{$width}' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
-}
 
 @keyframes penStroke {
   from {
@@ -40,29 +33,6 @@ $ink: variables.$greyish;
     text-wrap: balance;
   }
 
-  // Pen marks
-  del,
-  .underlined {
-    text-decoration: none;
-    background: stroke($paper) no-repeat 0 60% / 100% 0.3em;
-  }
-
-  .underlined {
-    background-position: 0 100%;
-  }
-
-  ins {
-    display: inline-block;
-    color: $paper;
-    font-family: "Covered By Your Grace", cursive;
-    font-weight: 400;
-    font-size: 1.15em;
-    line-height: 0.9;
-    word-spacing: -0.2em;
-    text-decoration: none;
-    transform: rotate(-2deg);
-  }
-
   // Intro
   .teaching-intro {
     padding-top: clamp(2rem, 7vw, 5rem);
@@ -89,26 +59,6 @@ $ink: variables.$greyish;
       max-width: 36em;
       font-size: 1.35rem;
       font-weight: 400;
-    }
-  }
-
-  .teaching-button {
-    display: inline-block;
-    margin-top: 1rem;
-    padding: 0.75rem 1.5rem;
-    background-color: $paper;
-    color: $ink;
-    font-size: 1.15rem;
-    font-weight: 700;
-    text-decoration: none;
-
-    &:hover {
-      background-color: variables.$white;
-    }
-
-    &:focus-visible {
-      outline: 3px solid variables.$white;
-      outline-offset: 3px;
     }
   }
 
@@ -277,16 +227,6 @@ $ink: variables.$greyish;
     p {
       max-width: 32em;
       font-size: 1.35rem;
-    }
-
-    a {
-      color: $paper;
-      font-weight: 600;
-      text-underline-offset: 0.2em;
-
-      &:hover {
-        color: variables.$white;
-      }
     }
   }
 }

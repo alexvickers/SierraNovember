@@ -22,7 +22,7 @@ export default AboutPage;
 
 export const Head = () => (
   <SeoHead
-    pageTitle="Meet Alexandre Aimbiré | Developer, English Teacher & Guitar Nerd"
+    pageTitle="Meet Alexandre Aimbiré | English Teacher & Guitar Nerd"
     pageUrl={`https://www.sierranovember.com.br/about`}
     bodyClass="about"
   />
