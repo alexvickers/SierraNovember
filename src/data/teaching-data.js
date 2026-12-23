@@ -45,13 +45,10 @@ export const examples = [
     id: "novel",
     label: "A novel",
     text: [
-      "Mrs. Dalloway said she ",
-      { mark: "would", ins: "will" },
-      " buy the flowers ",
-      { mark: "herself", ins: "myself" },
-      ".",
+      "The sky above the port was the color of television, tuned to a ",
+      { mark: "dead channel.", ins: "grey? blue?" },
     ],
-    note: "Nothing to correct, it's Virginia Woolf. But what did Mrs. Dalloway actually say? Work back to her exact words and you've done reported speech without opening a grammar book.",
+    note: "Nothing to correct, it's William Gibson's Neuromancer. In 1984 a dead channel was grey static, but plenty of TVs since then just go blue. So what does the sky over Chiba City look like? Argue your case.",
   },
   {
     id: "record",
