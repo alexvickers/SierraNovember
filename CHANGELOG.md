@@ -9,6 +9,7 @@ The site is published on every merge into `main`, so changes are grouped by mont
 ### Added
 
 - Teaching page about English lessons, with examples that get marked up with a pen. It is linked from the menu and the About page.
+- WhatsApp button on the About page. Clicks on every WhatsApp button are counted in Google Analytics as `whatsapp_click`.
 - Project documentation: a full README, this changelog and `CLAUDE.md`.
 - Concert photos: Ludovic and Sefosse.
 - Portfolio tags pick light or dark text based on their background color.
@@ -17,6 +18,7 @@ The site is published on every merge into `main`, so changes are grouped by mont
 
 - The homepage, menu and About page now lead with teaching, with web development as background. The tech icons are gone from the homepage.
 - Redesigned the About page as a record sleeve, with a Side A and Side B tracklist, photos and links.
+- Yellow buttons have slightly rounded corners.
 - Pinned Node 22.23.5 and npm 10.9.9 for Netlify builds.
 
 ### Fixed

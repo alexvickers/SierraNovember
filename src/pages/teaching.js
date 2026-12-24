@@ -1,26 +1,12 @@
 import * as React from "react";
-import { FaWhatsapp } from "react-icons/fa";
 import Layout from "../components/Layout";
 import ImageMe from "../components/ImageMe";
 import MarkedText from "../components/MarkedText";
 import TeachingExamples from "../components/TeachingExamples";
+import WhatsAppLink from "../components/WhatsAppLink";
 import { SeoHead } from "../components/SEOHead";
 import { subjects } from "../data/teaching-data";
 import { useSiteMetadata } from "../hooks/useSiteMetadata";
-
-// Country code, area code and number, digits only
-const WHATSAPP_NUMBER = "5511946877612";
-
-const WhatsAppLink = ({ children }) => (
-  <a
-    href={`https://wa.me/${WHATSAPP_NUMBER}`}
-    className="pen-button"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    <FaWhatsapp aria-hidden="true" /> {children}
-  </a>
-);
 
 const TeachingPage = () => {
   const { title: siteTitle } = useSiteMetadata();
@@ -38,7 +24,9 @@ const TeachingPage = () => {
           textbook. I make the lessons from your job, your taste and whatever is
           giving you trouble this week.
         </p>
-        <WhatsAppLink>Ask me about lessons</WhatsAppLink>
+        <WhatsAppLink placement="teaching_top">
+          Ask me about lessons
+        </WhatsAppLink>
       </section>
 
       <TeachingExamples />
@@ -74,7 +62,9 @@ const TeachingPage = () => {
           Tell me what you do, what you're into and where English gets in your
           way. We'll take it from there.
         </p>
-        <WhatsAppLink>Message me on WhatsApp</WhatsAppLink>
+        <WhatsAppLink placement="teaching_bottom">
+          Message me on WhatsApp
+        </WhatsAppLink>
       </section>
     </Layout>
   );
