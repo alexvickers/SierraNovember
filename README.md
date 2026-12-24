@@ -80,7 +80,7 @@ The variable is read at build time, so changing it requires a new build. `.env*`
 ### Add a portfolio project
 
 1. Put a screenshot in `src/assets/images/portfolio/`.
-2. Import it in `src/data/portfolio-data.js` and add an entry with `title`, `description`, `image`, `tags`, and optionally `link` and `github`. Projects appear in the order they are listed.
+2. In `src/data/portfolio-data.js`, copy an existing entry and point the `src` of its `StaticImage` at the new file. Each entry has `title`, `description`, `image`, `tags`, and optionally `link` and `github`. Projects appear in the order they are listed.
 3. If you use a new tag, give it an icon and a color in `src/data/techstack-meta.js`. Unknown tags still work, but appear gray and without an icon.
 
 ### Edit everything else

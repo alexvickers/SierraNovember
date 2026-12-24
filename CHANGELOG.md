@@ -29,6 +29,9 @@ The site is published on every merge into `main`, so changes are grouped by mont
 - Description of the 404 page.
 - Fade-in animation of the portfolio tags.
 - Invisible cards on the About page. Bootstrap's CSS variables were being lost during the build, which affected styles across the site.
+- Homepage content cut off on small laptop screens, and sitting slightly to the right of the other pages.
+- Oversized images on the Portfolio and Photography pages.
+- Google Analytics counting the first page of each visit twice.
 
 ## 2026-11
 
