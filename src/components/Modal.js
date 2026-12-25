@@ -1,8 +1,16 @@
 import * as React from "react";
 import { GatsbyImage } from "gatsby-plugin-image";
+import { useLang } from "../i18n/languages";
 import { motion, AnimatePresence } from "framer-motion";
 
+const copy = {
+  en: { close: "Close modal" },
+  pt: { close: "Fechar foto" },
+};
+
 const Modal = ({ image, alt, onClose }) => {
+  const t = copy[useLang()];
+
   React.useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === "Escape") {
@@ -79,7 +87,7 @@ const Modal = ({ image, alt, onClose }) => {
             fontSize: "2rem",
             cursor: "pointer",
           }}
-          aria-label="Close modal"
+          aria-label={t.close}
         >
           &times;
         </button>
