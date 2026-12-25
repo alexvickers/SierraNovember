@@ -2,10 +2,10 @@ module.exports = {
   siteMetadata: {
     title: `Sierra November`,
     description: `Personal website and portfolio of Alexandre Aimbiré`,
+    descriptionPt: `Site pessoal e portfólio de Alexandre Aimbiré`,
     author: `Alexandre Aimbiré`,
     siteUrl: `https://www.sierranovember.com.br`,
     image: `https://www.sierranovember.com.br/og-image.jpg`,
-    lang: `en`,
   },
   plugins: [
     {

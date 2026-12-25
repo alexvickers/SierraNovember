@@ -8,6 +8,7 @@ The site is published on every merge into `main`, so changes are grouped by mont
 
 ### Added
 
+- The whole site in Brazilian Portuguese, under `/pt/`, with an EN/PT toggle in the header.
 - Teaching page about English lessons, with examples that get marked up with a pen. It is linked from the menu and the About page.
 - WhatsApp button on the About page. Clicks on every WhatsApp button are counted in Google Analytics as `whatsapp_click`.
 - Project documentation: a full README, this changelog and `CLAUDE.md`.

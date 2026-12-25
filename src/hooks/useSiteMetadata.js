@@ -7,8 +7,10 @@ export const useSiteMetadata = () => {
         siteMetadata {
           title
           description
+          descriptionPt
           author
           image
+          siteUrl
         }
       }
     }

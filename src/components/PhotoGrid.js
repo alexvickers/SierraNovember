@@ -4,6 +4,20 @@ import { getImage } from "gatsby-plugin-image";
 import gridData from "../data/grid-data";
 import Modal from "./Modal";
 import LazyImage from "./LazyImage";
+import { useLang } from "../i18n/languages";
+
+const copy = {
+  en: {
+    view: (title) => `View ${title}`,
+    alt: (title, location) =>
+      `${title}${location ? ` at ${location}` : ""} by Alexandre Aimbiré`,
+  },
+  pt: {
+    view: (title) => `Ver foto: ${title}`,
+    alt: (title, location) =>
+      `${title}${location ? `, ${location}` : ""}. Foto de Alexandre Aimbiré`,
+  },
+};
 
 const FEATURED_COUNT = 8;
 
@@ -22,15 +36,21 @@ const getOrdinal = (n) => {
   return s[(v - 20) % 10] || s[v] || s[0];
 };
 
-const formatDateWithOrdinal = (dateStr) => {
+const formatDate = (dateStr, lang) => {
   const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr);
   const date = match
     ? new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]))
     : new Date(dateStr);
 
   const day = date.getDate();
-  const month = date.toLocaleString("en-US", { month: "long" });
   const year = date.getFullYear();
+
+  if (lang === "pt") {
+    const month = date.toLocaleString("pt-BR", { month: "long" });
+    return `${day === 1 ? "1º" : day} de ${month} de ${year}`;
+  }
+
+  const month = date.toLocaleString("en-US", { month: "long" });
 
   return `${month} ${day}${getOrdinal(day)}, ${year}`;
 };
@@ -51,6 +71,8 @@ const withSizes = (image, sizes) => ({
 });
 
 const PhotoGrid = () => {
+  const lang = useLang();
+  const t = copy[lang];
   const data = useStaticQuery(graphql`
     query ConcertImagesQuery {
       allFile(
@@ -130,9 +152,7 @@ const PhotoGrid = () => {
           const isPortrait = gatsbyImage.height > gatsbyImage.width;
           const isFeatured = !isPortrait && layout.featured.has(index);
 
-          const alt = location
-            ? `${title} at ${location} by Alexandre Aimbiré`
-            : `${title} by Alexandre Aimbiré`;
+          const alt = t.alt(title, location);
 
           return (
             <div
@@ -145,7 +165,7 @@ const PhotoGrid = () => {
                 <button
                   type="button"
                   className="button"
-                  aria-label={`View ${title}`}
+                  aria-label={t.view(title)}
                   onClick={() => setModalImage({ image: gatsbyImage, alt })}
                   style={{
                     all: "unset",
@@ -166,7 +186,7 @@ const PhotoGrid = () => {
                   <span className="artist">{title}</span>
                   {location && <span className="location">{location}</span>}
                   {date && (
-                    <span className="date">{formatDateWithOrdinal(date)}</span>
+                    <span className="date">{formatDate(date, lang)}</span>
                   )}
                 </div>
               </div>

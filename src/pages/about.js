@@ -6,11 +6,19 @@ import AboutContact from "../components/AboutContact";
 import { SeoHead } from "../components/SEOHead";
 import { useSiteMetadata } from "../hooks/useSiteMetadata";
 
-const AboutPage = () => {
+const copy = {
+  en: { pageTitle: "Meet Alexandre Aimbiré | English Teacher & Guitar Nerd" },
+  pt: {
+    pageTitle:
+      "Conheça Alexandre Aimbiré | Professor de inglês e nerd de guitarra",
+  },
+};
+
+const AboutPage = ({ pageContext: { lang, basePath } }) => {
   const { title: siteTitle } = useSiteMetadata();
 
   return (
-    <Layout siteTitle={siteTitle} pageTitle="About Me">
+    <Layout siteTitle={siteTitle} lang={lang} basePath={basePath}>
       <AboutIntro />
       <Extras />
       <AboutContact />
@@ -20,10 +28,11 @@ const AboutPage = () => {
 
 export default AboutPage;
 
-export const Head = () => (
+export const Head = ({ pageContext: { lang, basePath } }) => (
   <SeoHead
-    pageTitle="Meet Alexandre Aimbiré | English Teacher & Guitar Nerd"
-    pageUrl={`https://www.sierranovember.com.br/about`}
+    pageTitle={copy[lang].pageTitle}
+    lang={lang}
+    basePath={basePath}
     bodyClass="about"
   />
 );

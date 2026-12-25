@@ -12,11 +12,20 @@ Personal website of Alexandre Aimbiré: a static Gatsby 5 / React 18 site in pla
 
 ## Architecture
 
-- Each page in `src/pages/` wraps its content in `Layout` and exports a `Head` that renders `SeoHead` with `pageTitle`, `pageUrl` and `bodyClass`. `pageDescription` is optional.
+- Each page in `src/pages/` wraps its content in `Layout` and exports a `Head` that renders `SeoHead` with `pageTitle`, `lang`, `basePath` and `bodyClass`. `pageDescription` is optional.
 - `bodyClass` matters: page styles are scoped to it (`body.index`, `.portfolio`, `.about`, and `body.four` for the 404).
 - Repeated content lives in `src/data/`, separate from the components that render it.
 - Global styles start at `src/styles/styles.scss`, imported by `Layout`. It uses `@use`, not `@import`, for Sass files. New partials must be added there. `fog.scss` and `cursor.scss` are the exceptions, imported by their own components.
 - Bootstrap is used for its CSS only. Its JavaScript is not loaded, so `data-bs-*` behavior does not work.
+
+### Languages
+
+- `gatsby-node.js` publishes every page except the 404 twice: English at its usual address, Brazilian Portuguese under `/pt/`. Both use the same page file, which reads `lang` (`en` or `pt`) and `basePath` (the address without the language) from `pageContext` and passes them to `Layout` and `SeoHead`.
+- Text sits next to its translation, in a `copy = { en, pt }` object in the component or in `{ en, pt }` fields in `src/data/`. When you change one language, change the other.
+- Components read the language with `useLang()` from `src/i18n/languages.js`.
+- Link to other pages with `LocalLink`, not Gatsby's `Link`, or the visitor falls back to English.
+- Netlify serves a single 404 file, so `404.js` picks its language in the browser from the address.
+- The magazine is always spelled "Under Floripa".
 
 ### Photo grid
 
