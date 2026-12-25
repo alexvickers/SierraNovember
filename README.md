@@ -85,16 +85,17 @@ The variable is read at build time, so changing it requires a new build. `.env*`
 
 ### Edit everything else
 
-| Content                          | File                            |
-| -------------------------------- | ------------------------------- |
-| Homepage text                    | `src/pages/index.js`            |
-| Phrases in the animated headline | `src/components/HomeHeader.js`  |
-| About introduction               | `src/components/AboutIntro.js`  |
-| About cards                      | `src/data/extras-data.js`       |
-| Teaching examples and subjects   | `src/data/teaching-data.js`     |
-| Rest of the Teaching page        | `src/pages/teaching.js`         |
-| Social links                     | `src/components/socialLinks.js` |
-| Site title, description and URL  | `gatsby-config.js`              |
+| Content                          | File                             |
+| -------------------------------- | -------------------------------- |
+| Homepage text                    | `src/pages/index.js`             |
+| Phrases in the animated headline | `src/components/HomeHeader.js`   |
+| About introduction               | `src/components/AboutIntro.js`   |
+| About cards                      | `src/data/extras-data.js`        |
+| Teaching examples and subjects   | `src/data/teaching-data.js`      |
+| Rest of the Teaching page        | `src/pages/teaching.js`          |
+| Social links                     | `src/components/socialLinks.js`  |
+| WhatsApp number                  | `src/components/WhatsAppLink.js` |
+| Site title, description and URL  | `gatsby-config.js`               |
 
 ## Project structure
 

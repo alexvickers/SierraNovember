@@ -1,4 +1,5 @@
 import * as React from "react";
+import WhatsAppLink from "./WhatsAppLink";
 import { socialLinks } from "./socialLinks";
 
 const CONTACTS = ["LinkedIn", "Instagram"];
@@ -19,8 +20,9 @@ const AboutContact = () => {
               </a>
             </React.Fragment>
           ))}
-        .
+        . If it's about English lessons, WhatsApp is the quickest way.
       </p>
+      <WhatsAppLink placement="about">Message me on WhatsApp</WhatsAppLink>
     </section>
   );
 };
