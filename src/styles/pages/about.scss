@@ -217,10 +217,5 @@ $ink: variables.$greyish;
         color: $side-a;
       }
     }
-
-    // Yellow is the teacher's pen. This page has the colors of the record.
-    .pen-button:not(:hover) {
-      background-color: $side-a;
-    }
   }
 }
