@@ -1,10 +1,30 @@
 import * as React from "react";
 import Layout from "../components/Layout";
 import { SeoHead } from "../components/SEOHead";
-import { Link } from "gatsby";
+import LocalLink from "../components/LocalLink";
 import portfolioData from "../data/portfolio-data";
 import { tagMetaMap, customColors } from "../data/techstack-meta";
 import { useSiteMetadata } from "../hooks/useSiteMetadata";
+
+const copy = {
+  en: {
+    pageTitle:
+      "WordPress & React Projects | Developer Portfolio of Alexandre Aimbiré",
+    title: "Portfolio",
+    intro:
+      "Some of the stuff I’ve built over the years — WordPress sites, React apps, a few things in between. Mostly clean code, always made with care.",
+    view: "View Project",
+    github: "View on GitHub",
+  },
+  pt: {
+    pageTitle: "Projetos em WordPress e React | Portfólio de Alexandre Aimbiré",
+    title: "Portfólio",
+    intro:
+      "Um pouco do que construí ao longo dos anos: sites em WordPress, apps em React e algumas coisas no meio do caminho. Código limpo quase sempre, carinho sempre.",
+    view: "Ver projeto",
+    github: "Ver no GitHub",
+  },
+};
 
 const cardStyle = {
   backgroundColor: "#f1f1f1",
@@ -33,29 +53,24 @@ const textColorFor = (hex) => {
   return luminance > 0.2 ? "#1d1d1d" : "#ffffff";
 };
 
-const PortfolioPage = () => {
+const PortfolioPage = ({ pageContext: { lang, basePath } }) => {
+  const t = copy[lang];
   const { title: siteTitle } = useSiteMetadata();
 
   return (
-    <Layout siteTitle={siteTitle}>
+    <Layout siteTitle={siteTitle} lang={lang} basePath={basePath}>
       <div className="container py-3 py-lg-5">
-        <h1 className="mb-3">Portfolio</h1>
-        <p className="mb-4">
-          Some of the stuff I’ve built over the years — WordPress sites, React
-          apps, a few things in between. Mostly clean code, always made with
-          care.
-        </p>
+        <h1 className="mb-3">{t.title}</h1>
+        <p className="mb-4">{t.intro}</p>
         <div className="row gy-5">
           {portfolioData.map((project, index) => (
             <div className="col-12" key={index}>
               <div className="card h-100 flex-md-row" style={cardStyle}>
-                <div className="col-lg-5 h-100">
-                  {project.image}
-                </div>
+                <div className="col-lg-5 h-100">{project.image}</div>
                 <div className="col-lg-7 d-flex flex-column p-4">
                   <div className="card-body d-flex flex-column h-100">
                     <h5 className="card-title">{project.title}</h5>
-                    <p className="card-text">{project.description}</p>
+                    <p className="card-text">{project.description[lang]}</p>
                     <div className="mb-3 d-flex flex-wrap">
                       {project.tags.map((tag, i) => {
                         const meta = tagMetaMap[tag.toLowerCase()];
@@ -91,16 +106,16 @@ const PortfolioPage = () => {
                             className="btn"
                             style={buttonStyle}
                           >
-                            View Project
+                            {t.view}
                           </a>
                         ) : (
-                          <Link
+                          <LocalLink
                             to={project.link}
                             className="btn"
                             style={buttonStyle}
                           >
-                            View Project
-                          </Link>
+                            {t.view}
+                          </LocalLink>
                         ))}
                       {project.github && (
                         <a
@@ -110,7 +125,7 @@ const PortfolioPage = () => {
                           className="btn"
                           style={buttonStyle}
                         >
-                          View on GitHub
+                          {t.github}
                         </a>
                       )}
                     </div>{" "}
@@ -127,10 +142,11 @@ const PortfolioPage = () => {
 
 export default PortfolioPage;
 
-export const Head = () => (
+export const Head = ({ pageContext: { lang, basePath } }) => (
   <SeoHead
-    pageTitle="WordPress & React Projects | Developer Portfolio of Alexandre Aimbiré"
-    pageUrl={`https://www.sierranovember.com.br/portfolio`}
+    pageTitle={copy[lang].pageTitle}
+    lang={lang}
+    basePath={basePath}
     bodyClass="portfolio"
   />
 );

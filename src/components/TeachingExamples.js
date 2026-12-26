@@ -2,8 +2,22 @@ import * as React from "react";
 import { useState } from "react";
 import MarkedText from "./MarkedText";
 import { examples } from "../data/teaching-data";
+import { useLang } from "../i18n/languages";
+
+const copy = {
+  en: {
+    title: "Bring something. We'll start there.",
+    pick: "Pick an example",
+  },
+  pt: {
+    title: "Traga alguma coisa. A gente começa por ela.",
+    pick: "Escolha um exemplo",
+  },
+};
 
 const TeachingExamples = () => {
+  const lang = useLang();
+  const t = copy[lang];
   const [current, setCurrent] = useState(examples[0]);
   // The first example is already marked when the page loads. The pen only moves
   // once somebody picks one.
@@ -16,8 +30,8 @@ const TeachingExamples = () => {
 
   return (
     <section className="container teaching-examples">
-      <h2>Bring something. We'll start there.</h2>
-      <div className="picker" role="group" aria-label="Pick an example">
+      <h2>{t.title}</h2>
+      <div className="picker" role="group" aria-label={t.pick}>
         {examples.map((example) => (
           <button
             key={example.id}
@@ -25,16 +39,16 @@ const TeachingExamples = () => {
             aria-pressed={example.id === current.id}
             onClick={() => pick(example)}
           >
-            {example.label}
+            {example.label[lang]}
           </button>
         ))}
       </div>
       <div className="sheet" aria-live="polite">
         <div key={current.id} className={picked ? "is-writing" : undefined}>
-          <p className="sheet-text">
+          <p className="sheet-text" lang="en">
             <MarkedText text={current.text} />
           </p>
-          <p className="sheet-note">{current.note}</p>
+          <p className="sheet-note">{current.note[lang]}</p>
         </div>
       </div>
     </section>

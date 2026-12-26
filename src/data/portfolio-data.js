@@ -7,8 +7,10 @@ import { StaticImage } from "gatsby-plugin-image";
 const portfolioData = [
   {
     title: "AnswerSuite Insights",
-    description:
-      "AnswerSuite Insights is a corporate website for a biopharmaceutical market intelligence platform, built with Next.js as a static site while I was part of the development team at BoldSky, a digital studio within Syneos Health. The project emphasizes performance, SEO, and a clean, accessible user experience.",
+    description: {
+      en: "AnswerSuite Insights is a corporate website for a biopharmaceutical market intelligence platform, built with Next.js as a static site while I was part of the development team at BoldSky, a digital studio within Syneos Health. The project emphasizes performance, SEO, and a clean, accessible user experience.",
+      pt: "O AnswerSuite Insights é o site corporativo de uma plataforma de inteligência de mercado biofarmacêutico. É um site estático feito em Next.js, de quando eu fazia parte do time de desenvolvimento da BoldSky, estúdio digital da Syneos Health. O projeto prioriza desempenho, SEO e uma experiência limpa e acessível.",
+    },
     image: (
       <StaticImage
         src="../assets/images/portfolio/answersuite.png"
@@ -24,8 +26,10 @@ const portfolioData = [
   },
   {
     title: "Princeton Election Consortium",
-    description:
-      "A custom WordPress build for Princeton’s Election Consortium, ahead of the 2022 midterms. Designed to mimic the look and feel of a newspaper, but built as a lightweight single-page app — fast, responsive, and easy to navigate. This project was completed while I was working at Goodfolk Agency.",
+    description: {
+      en: "A custom WordPress build for Princeton’s Election Consortium, ahead of the 2022 midterms. Designed to mimic the look and feel of a newspaper, but built as a lightweight single-page app — fast, responsive, and easy to navigate. This project was completed while I was working at Goodfolk Agency.",
+      pt: "Um site WordPress sob medida para o Election Consortium de Princeton, feito antes das eleições legislativas americanas de 2022. O visual imita o de um jornal, mas por trás está uma single-page app leve: rápida, responsiva e fácil de navegar. Fiz este projeto quando trabalhava na Goodfolk Agency.",
+    },
     image: (
       <StaticImage
         src="../assets/images/portfolio/pec.png"
@@ -40,8 +44,10 @@ const portfolioData = [
   },
   {
     title: "MIT Energy Initiative",
-    description:
-      "A redesign of the MIT Energy Initiative’s website, focused on improving accessibility and usability. We prioritized intuitive navigation, mobile responsiveness, and compliance with WCAG 2.1 Level AA accessibility standards to ensure the site is inclusive for all users — from researchers to industry professionals. This project was completed while I was working at Goodfolk Agency.",
+    description: {
+      en: "A redesign of the MIT Energy Initiative’s website, focused on improving accessibility and usability. We prioritized intuitive navigation, mobile responsiveness, and compliance with WCAG 2.1 Level AA accessibility standards to ensure the site is inclusive for all users — from researchers to industry professionals. This project was completed while I was working at Goodfolk Agency.",
+      pt: "Um redesign do site da MIT Energy Initiative, com foco em acessibilidade e usabilidade. Priorizamos a navegação intuitiva, a adaptação para celular e a conformidade com o nível AA das WCAG 2.1, para que o site seja inclusivo para todo mundo, de pesquisadores a profissionais do setor. Fiz este projeto quando trabalhava na Goodfolk Agency.",
+    },
     image: (
       <StaticImage
         src="../assets/images/portfolio/mit.png"
@@ -56,8 +62,10 @@ const portfolioData = [
   },
   {
     title: "HUE | The Magazine of FIT",
-    description:
-      "A complete overhaul of the HUE website for the Fashion Institute of Technology. The focus was on creating a visually striking, user-friendly design that reflected the vibrant nature of the FIT community while ensuring accessibility and easy navigation for students, faculty, and visitors alike. This project was completed while I was working at Goodfolk Agency.",
+    description: {
+      en: "A complete overhaul of the HUE website for the Fashion Institute of Technology. The focus was on creating a visually striking, user-friendly design that reflected the vibrant nature of the FIT community while ensuring accessibility and easy navigation for students, faculty, and visitors alike. This project was completed while I was working at Goodfolk Agency.",
+      pt: "Uma reformulação completa do site da HUE para o Fashion Institute of Technology. O foco foi criar um design marcante e fácil de usar, que refletisse a energia da comunidade do FIT e garantisse acessibilidade e boa navegação para estudantes, professores e visitantes. Fiz este projeto quando trabalhava na Goodfolk Agency.",
+    },
     image: (
       <StaticImage
         src="../assets/images/portfolio/hue.png"
@@ -72,8 +80,10 @@ const portfolioData = [
   },
   {
     title: "2021 OSAC Annual Briefing",
-    description:
-      "The online home for the 2021 OSAC Annual Briefing — a key event hosted by the U.S. State Department for the global security community. Developed in WordPress with a focus on responsive design and subtle, polished animations to enhance user experience. This project was completed while I was working at Goodfolk Agency.",
+    description: {
+      en: "The online home for the 2021 OSAC Annual Briefing — a key event hosted by the U.S. State Department for the global security community. Developed in WordPress with a focus on responsive design and subtle, polished animations to enhance user experience. This project was completed while I was working at Goodfolk Agency.",
+      pt: "A casa on-line do OSAC Annual Briefing de 2021, um evento importante do Departamento de Estado dos EUA para a comunidade global de segurança. Desenvolvido em WordPress, com foco em design responsivo e animações sutis e bem-acabadas. Fiz este projeto quando trabalhava na Goodfolk Agency.",
+    },
     image: (
       <StaticImage
         src="../assets/images/portfolio/osac.png"
@@ -88,8 +98,10 @@ const portfolioData = [
   },
   {
     title: "Exame",
-    description:
-      "A comprehensive redesign of Exame's digital platform, Brazil's leading business and finance news outlet. The project involved streamlining the user interface for improved navigation and readability, enhancing SEO performance, and optimizing ad placements to boost monetization—all while modernizing the site's visual identity. This was implemented as a headless site, leveraging a decoupled architecture for greater flexibility and performance.",
+    description: {
+      en: "A comprehensive redesign of Exame's digital platform, Brazil's leading business and finance news outlet. The project involved streamlining the user interface for improved navigation and readability, enhancing SEO performance, and optimizing ad placements to boost monetization—all while modernizing the site's visual identity. This was implemented as a headless site, leveraging a decoupled architecture for greater flexibility and performance.",
+      pt: "Um redesign completo da plataforma digital da Exame, principal veículo de negócios e finanças do Brasil. O projeto simplificou a interface para melhorar a navegação e a leitura, reforçou o SEO e otimizou os espaços de anúncio para aumentar a receita, além de modernizar a identidade visual. Foi feito como um site headless, com arquitetura desacoplada para ganhar flexibilidade e desempenho.",
+    },
     image: (
       <StaticImage
         src="../assets/images/portfolio/exame.png"
@@ -113,7 +125,10 @@ const portfolioData = [
   },
   {
     title: "Driver Log",
-    description: "Driver Log is a mobile-first PWA I built to see what rideshare driving really pays. I log shifts and expenses, and the dashboard shows net profit, net per hour, and cost per km. It's a static Next.js and TypeScript app that works offline, with data stored locally in IndexedDB: no account, no backend. Built in collaboration with Claude, Anthropic's AI assistant; I made the product decisions, tested, and deployed it.",
+    description: {
+      en: "Driver Log is a mobile-first PWA I built to see what rideshare driving really pays. I log shifts and expenses, and the dashboard shows net profit, net per hour, and cost per km. It's a static Next.js and TypeScript app that works offline, with data stored locally in IndexedDB: no account, no backend. Built in collaboration with Claude, Anthropic's AI assistant; I made the product decisions, tested, and deployed it.",
+      pt: "O Driver Log é um PWA mobile-first que criei para descobrir quanto dirigir por aplicativo realmente rende. Eu registro turnos e despesas, e o painel mostra lucro líquido, ganho líquido por hora e custo por km. É um app estático em Next.js e TypeScript que funciona off-line, com os dados guardados localmente no IndexedDB: sem conta, sem back-end. Feito em colaboração com o Claude, o assistente de IA da Anthropic; eu tomei as decisões de produto, testei e publiquei.",
+    },
     image: (
       <StaticImage
         src="../assets/images/portfolio/driver.png"
@@ -129,8 +144,10 @@ const portfolioData = [
   },
   {
     title: "Under Floripa",
-    description:
-      "I designed and built Under Floripa, an independent music and culture website, with a custom WordPress theme and plugins. These include a concert agenda that uses AI to import events from ten ticketing sites, and an AI proofreader tuned to our house style. I also lead content strategy and maintenance, and write reviews and features.",
+    description: {
+      en: "I designed and built Under Floripa, an independent music and culture website, with a custom WordPress theme and plugins. These include a concert agenda that uses AI to import events from ten ticketing sites, and an AI proofreader tuned to our house style. I also lead content strategy and maintenance, and write reviews and features.",
+      pt: "Projetei e desenvolvi o Under Floripa, um site independente de música e cultura, com tema e plugins WordPress próprios. Entre eles estão uma agenda de shows que usa IA para importar eventos de dez sites de ingressos e um revisor de texto com IA ajustado ao nosso manual de estilo. Também cuido da estratégia de conteúdo e da manutenção, e escrevo resenhas e reportagens.",
+    },
     image: (
       <StaticImage
         src="../assets/images/portfolio/underfloripa.png"
@@ -146,8 +163,10 @@ const portfolioData = [
   },
   {
     title: "Sierra November",
-    description:
-      "This is my personal portfolio site where I show off my work as a frontend developer and designer. It’s a mix of everything I love to do—building clean, responsive, and user-friendly websites.",
+    description: {
+      en: "This is my personal portfolio site where I show off my work as a frontend developer and designer. It’s a mix of everything I love to do—building clean, responsive, and user-friendly websites.",
+      pt: "Este é o meu site pessoal, onde mostro meu trabalho como desenvolvedor front-end e designer. É uma mistura de tudo o que eu amo fazer: sites limpos, responsivos e fáceis de usar.",
+    },
     image: (
       <StaticImage
         src="../assets/images/portfolio/sierra.png"
@@ -158,7 +177,15 @@ const portfolioData = [
       />
     ),
     github: "https://github.com/alexvickers/SierraNovember",
-    tags: ["gatsby", "react", "javascript", "bootstrap", "sass", "graphql", "netlify"],
+    tags: [
+      "gatsby",
+      "react",
+      "javascript",
+      "bootstrap",
+      "sass",
+      "graphql",
+      "netlify",
+    ],
   },
 ];
 

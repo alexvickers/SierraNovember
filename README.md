@@ -15,6 +15,8 @@ It is a static site built with [Gatsby](https://www.gatsbyjs.com/) and hosted on
 | `/about`       | Longer bio and interests                                        | `src/pages/about.js`       |
 | 404            | "Into the Void"                                                 | `src/pages/404.js`         |
 
+Every page except the 404 is published in English at the address above and in Brazilian Portuguese under `/pt/`, such as `/pt/teaching/`. The EN/PT toggle in the header switches between them. `gatsby-node.js` creates both from the same page file.
+
 ## Tech stack
 
 - Gatsby 5 and React 18, in plain JavaScript
@@ -61,6 +63,14 @@ The variable is read at build time, so changing it requires a new build. `.env*`
 
 ## Updating the content
 
+### Edit text in both languages
+
+The English and Portuguese versions of a text sit in the same file, under `en` and `pt`. Changing one does not change the other, so edit both:
+
+```js
+label: { en: "A record", pt: "Um disco" }
+```
+
 ### Add a concert photo
 
 1. Put the image in `src/assets/images/concerts/`.
@@ -80,7 +90,7 @@ The variable is read at build time, so changing it requires a new build. `.env*`
 ### Add a portfolio project
 
 1. Put a screenshot in `src/assets/images/portfolio/`.
-2. In `src/data/portfolio-data.js`, copy an existing entry and point the `src` of its `StaticImage` at the new file. Each entry has `title`, `description`, `image`, `tags`, and optionally `link` and `github`. Projects appear in the order they are listed.
+2. In `src/data/portfolio-data.js`, copy an existing entry and point the `src` of its `StaticImage` at the new file. Each entry has `title`, `description`, `image`, `tags`, and optionally `link` and `github`. `description` is written in both languages. Projects appear in the order they are listed.
 3. If you use a new tag, give it an icon and a color in `src/data/techstack-meta.js`. Unknown tags still work, but appear gray and without an icon.
 
 ### Edit everything else
@@ -95,6 +105,7 @@ The variable is read at build time, so changing it requires a new build. `.env*`
 | Rest of the Teaching page        | `src/pages/teaching.js`          |
 | Social links                     | `src/components/socialLinks.js`  |
 | WhatsApp number                  | `src/components/WhatsAppLink.js` |
+| Menu labels                      | `src/components/header.js`       |
 | Site title, description and URL  | `gatsby-config.js`               |
 
 ## Project structure
@@ -105,10 +116,12 @@ src/
 ├── components/   Shared React components
 ├── data/         Portfolio, photo, tag and About content
 ├── hooks/        Site metadata hook
+├── i18n/         The two languages and their addresses
 ├── pages/        One file per page
 └── styles/       Sass, split into components, pages and animations
 static/           Files published as they are, such as the social sharing image
 gatsby-config.js  Site metadata and plugins
+gatsby-node.js    Publishes each page in both languages
 gatsby-ssr.js     Adds the Google Analytics script
 gatsby-browser.js Reports page changes to Google Analytics
 netlify.toml      Netlify build settings

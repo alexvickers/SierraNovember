@@ -1,3 +1,5 @@
+@use "../variables";
+
 header {
   .logo {
     display: inline-flex;
@@ -57,6 +59,35 @@ header {
         @media (min-width: 992px) {
           margin-bottom: 0;
         }
+      }
+    }
+  }
+
+  .language-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+
+    a {
+      padding: 0.25rem 0.4rem;
+      border-bottom: 3px solid transparent;
+      color: variables.$white;
+      font-weight: 500;
+      line-height: 1;
+      text-decoration: none;
+
+      &:hover {
+        border-color: variables.$white;
+      }
+
+      &[aria-current] {
+        border-color: variables.$pen-yellow;
+        color: variables.$pen-yellow;
+      }
+
+      &:focus-visible {
+        outline: 3px solid variables.$white;
+        outline-offset: 3px;
       }
     }
   }
