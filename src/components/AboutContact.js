@@ -10,7 +10,7 @@ const copy = {
     title: "Say hello",
     before: "Got a project, a gig or a record I should hear? Find me on",
     or: "or",
-    after: "If it's about English lessons, WhatsApp is the quickest way.",
+    after: "Got some English to untangle? Let's talk.",
     message: "Message me on WhatsApp",
   },
   pt: {
@@ -18,7 +18,7 @@ const copy = {
     before:
       "Tem um projeto, um show ou um disco que eu deveria ouvir? Me ache no",
     or: "ou no",
-    after: "Se for sobre aulas de inglês, o WhatsApp é o caminho mais rápido.",
+    after: "Quer destravar o inglês? Vamos conversar.",
     message: "Me chame no WhatsApp",
   },
 };
