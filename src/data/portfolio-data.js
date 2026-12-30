@@ -146,8 +146,8 @@ const portfolioData = [
   {
     title: "Under Floripa",
     description: {
-      en: "I designed and built Under Floripa, an independent music and culture website, with a custom WordPress theme and plugins. These include a concert agenda that uses AI to import events from ten ticketing sites, and an AI proofreader tuned to our house style. I also lead content strategy and maintenance, and write reviews and features.",
-      pt: "Projetei e desenvolvi o Under Floripa, um site independente de música e cultura, com tema e plugins WordPress próprios. Entre eles estão uma agenda de shows que usa IA para importar eventos de dez sites de ingressos e um revisor de texto com IA ajustado ao nosso manual de estilo. Também cuido da estratégia de conteúdo e da manutenção, e escrevo resenhas e reportagens.",
+      en: "I designed and built Under Floripa, an independent music and culture website, with a custom WordPress theme and plugins. The latest redesign, done in collaboration with Claude, gave it a new look, album reviews you can filter by genre or sort by score, and a concert agenda you can browse by city or weekend. Behind the scenes, AI tools import events from ticketing sites, proofread to our house style and turn posts into Instagram carousels. I also lead content strategy and write reviews and features.",
+      pt: "Projetei e desenvolvi o Under Floripa, um site independente de música e cultura, com tema e plugins WordPress próprios. A reformulação mais recente, feita em colaboração com o Claude, trouxe um visual novo, resenhas de discos que dá para filtrar por gênero ou ordenar por nota e uma agenda de shows por cidade ou fim de semana. Nos bastidores, ferramentas com IA importam eventos de sites de ingressos, revisam textos conforme o nosso manual de estilo e transformam posts em carrosséis para o Instagram. Também cuido da estratégia de conteúdo e escrevo resenhas e reportagens.",
     },
     image: (
       <StaticImage
