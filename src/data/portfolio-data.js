@@ -126,8 +126,8 @@ const portfolioData = [
   {
     title: "Driver Log",
     description: {
-      en: "Driver Log is a mobile-first PWA I built to see what rideshare driving really pays. I log shifts and expenses, and the dashboard shows net profit, net per hour, and cost per km. It's a static Next.js and TypeScript app that works offline, with data stored locally in IndexedDB: no account, no backend. Built in collaboration with Claude, Anthropic's AI assistant; I made the product decisions, tested, and deployed it.",
-      pt: "O Driver Log é um PWA mobile-first que criei para descobrir quanto dirigir por aplicativo realmente rende. Eu registro turnos e despesas, e o painel mostra lucro líquido, ganho líquido por hora e custo por km. É um app estático em Next.js e TypeScript que funciona off-line, com os dados guardados localmente no IndexedDB: sem conta, sem back-end. Feito em colaboração com o Claude, o assistente de IA da Anthropic; eu tomei as decisões de produto, testei e publiquei.",
+      en: "Driver Log is a mobile-first PWA I built to see what rideshare driving really pays. I log shifts and expenses, and the dashboard shows net profit, net per hour, cost per km, and fuel economy. It's a static Next.js and TypeScript app in English and Brazilian Portuguese that works offline without an account, with optional cloud sync through Supabase. Built in collaboration with Claude, Anthropic's AI assistant; I made the product decisions, tested, and deployed it.",
+      pt: "O Driver Log é um PWA mobile-first que criei para descobrir quanto dirigir por aplicativo realmente rende. Eu registro turnos e despesas, e o painel mostra lucro líquido, ganho líquido por hora, custo por km e consumo de combustível. É um app estático em Next.js e TypeScript, em inglês e português, que funciona off-line e sem conta, com sincronização opcional na nuvem pelo Supabase. Feito em colaboração com o Claude, o assistente de IA da Anthropic; eu tomei as decisões de produto, testei e publiquei.",
     },
     image: (
       <StaticImage
