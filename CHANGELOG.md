@@ -4,6 +4,12 @@ Notable changes to [sierranovember.com.br](https://www.sierranovember.com.br), n
 
 The site is published on every merge into `main`, so changes are grouped by month instead of by release. Entries before December 2026 were reconstructed from the Git history. Routine dependency updates are left out. The version in `package.json` is noted where it changed; it has been 1.0.3 since May 2025.
 
+## 2027-01
+
+### Changed
+
+- New text and preview image for Driver Log in the portfolio.
+
 ## 2026-12
 
 ### Added
