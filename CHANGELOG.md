@@ -13,6 +13,7 @@ The site is published on every merge into `main`, so changes are grouped by mont
 ### Changed
 
 - New text and preview image for Driver Log in the portfolio.
+- New profile photo, also shown in the Sierra November preview image in the portfolio.
 
 ### Fixed
 
