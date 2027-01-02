@@ -51,7 +51,9 @@ export const gridData = [
     title: "Ratos de Porão",
     image: "ratos-de-porao-1.jpg",
     location: "Carioca Club",
-    date: "2025-06-23"
+    date: "2025-06-23",
+    camera: "Canon EOS Rebel T3",
+    lens: "18-55mm"
   },
   {
     title: "The Chisel",
@@ -63,19 +65,25 @@ export const gridData = [
     title: "Violeta de Outono",
     image: "violeta3.jpg",
     location: "Massarifest 2025",
-    date: "2025-07-14"
+    date: "2025-07-14",
+    camera: "Canon EOS Rebel T3",
+    lens: "18-55mm"
   },
   {
     title: "Retrato + Oruã",
     image: "retrato2.jpg",
     location: "Massarifest 2025",
-    date: "2025-07-14"
+    date: "2025-07-14",
+    camera: "Canon EOS Rebel T3",
+    lens: "18-55mm"
   },
   {
     title: "Retrato + Oruã",
     image: "retrato4.jpg",
     location: "Massarifest 2025",
-    date: "2025-07-14"
+    date: "2025-07-14",
+    camera: "Canon EOS Rebel T3",
+    lens: "18-55mm"
   },
   {
     title: "A Place to Bury Strangers",
@@ -328,7 +336,9 @@ export const gridData = [
     title: "Adorável Clichê",
     image: "adoravel.jpg",
     location: "Balaclava Fest 2026",
-    date: "2026-09-27"
+    date: "2026-09-27",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Wednesday",
@@ -358,25 +368,33 @@ export const gridData = [
     title: "DIIV",
     image: "diiv-1.jpg",
     location: "Balaclava Fest 2026",
-    date: "2026-09-27"
+    date: "2026-09-27",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "DIIV",
     image: "diiv-2.jpg",
     location: "Balaclava Fest 2026",
-    date: "2026-09-27"
+    date: "2026-09-27",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "DIIV",
     image: "diiv-3.jpg",
     location: "Balaclava Fest 2026",
-    date: "2026-09-27"
+    date: "2026-09-27",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Pedro the Lion",
     image: "pedro.jpg",
     location: "Balaclava Fest 2026",
-    date: "2026-09-26"
+    date: "2026-09-26",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Dry Cleaning",
@@ -388,13 +406,17 @@ export const gridData = [
     title: "Dry Cleaning",
     image: "cleaning-2.jpg",
     location: "Balaclava Fest 2026",
-    date: "2026-09-26"
+    date: "2026-09-26",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Blonde Redhead",
     image: "redhead.jpg",
     location: "Balaclava Fest 2026",
-    date: "2026-09-26"
+    date: "2026-09-26",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "El Mató a un Policía Motorizado",

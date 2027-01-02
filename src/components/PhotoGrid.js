@@ -140,7 +140,9 @@ const PhotoGrid = () => {
           transition: "opacity 0.3s ease",
         }}
       >
-        {layout.items.map(({ title, location, date, image }, index) => {
+        {layout.items.map((item, index) => {
+          const { title, location, date, image, camera, lens } = item;
+          const gear = [camera, lens].filter(Boolean).join(" · ");
           const imageSharp = imagesMap.get(image);
 
           if (!imageSharp) {
@@ -188,6 +190,7 @@ const PhotoGrid = () => {
                   {date && (
                     <span className="date">{formatDate(date, lang)}</span>
                   )}
+                  {gear && <span className="gear">{gear}</span>}
                 </div>
               </div>
             </div>
