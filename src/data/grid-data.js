@@ -212,31 +212,41 @@ export const gridData = [
     title: "Dave Hause",
     image: "dave-2.jpg",
     location: "Fabrique",
-    date: "2026-01-30"
+    date: "2026-01-30",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Dave Hause",
     image: "dave-3.jpg",
     location: "Fabrique",
-    date: "2026-01-30"
+    date: "2026-01-30",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Frank Turner",
     image: "frank-2.jpg",
     location: "Fabrique",
-    date: "2026-01-30"
+    date: "2026-01-30",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Katacombs",
     image: "katacombs-1.jpg",
     location: "Fabrique",
-    date: "2026-01-30"
+    date: "2026-01-30",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Katacombs",
     image: "katacombs-2.jpg",
     location: "Fabrique",
-    date: "2026-01-30"
+    date: "2026-01-30",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Sorosoro",
@@ -522,55 +532,73 @@ export const gridData = [
     title: "El Mató a un Policía Motorizado",
     image: "el-mato.jpg",
     location: "Cine Joia",
-    date: "2026-10-11"
+    date: "2026-10-11",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Los Otros",
     image: "los-otros.jpg",
     location: "Cine Joia",
-    date: "2026-10-11"
+    date: "2026-10-11",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Godspeed You! Black Emperor",
     image: "gsybe-1.jpg",
     location: "Audio",
-    date: "2026-11-23"
+    date: "2026-11-23",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Godspeed You! Black Emperor",
     image: "gsybe-2.jpg",
     location: "Audio",
-    date: "2026-11-23"
+    date: "2026-11-23",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Godspeed You! Black Emperor",
     image: "gsybe-3.jpg",
     location: "Audio",
-    date: "2026-11-23"
+    date: "2026-11-23",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Sefosse",
     image: "sefosse-1.jpg",
     location: "Desgosto",
-    date: "2026-12-18"
+    date: "2026-12-18",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Sefosse",
     image: "sefosse-2.jpg",
     location: "Desgosto",
-    date: "2026-12-18"
+    date: "2026-12-18",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Ludovic",
     image: "ludovic-1.jpg",
     location: "Desgosto",
-    date: "2026-12-18"
+    date: "2026-12-18",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   },
   {
     title: "Ludovic",
     image: "ludovic-2.jpg",
     location: "Desgosto",
-    date: "2026-12-18"
+    date: "2026-12-18",
+    camera: "Canon EOS Rebel T3",
+    lens: "50mm f/1.8"
   }
 ];
 

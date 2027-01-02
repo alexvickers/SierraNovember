@@ -8,7 +8,7 @@ The site is published on every merge into `main`, so changes are grouped by mont
 
 ### Added
 
-- Camera and lens in the concert photo captions, for the photos that have them filled in.
+- Camera and lens in the concert photo captions.
 
 ### Changed
 
