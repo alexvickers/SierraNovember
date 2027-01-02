@@ -549,8 +549,8 @@ export const gridData = [
     image: "gsybe-1.jpg",
     location: "Audio",
     date: "2026-11-23",
-    camera: "Canon EOS Rebel T3",
-    lens: "50mm f/1.8"
+    camera: "Fujifilm X20",
+    lens: "28-112mm"
   },
   {
     title: "Godspeed You! Black Emperor",
