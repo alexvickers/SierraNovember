@@ -6,9 +6,17 @@ The site is published on every merge into `main`, so changes are grouped by mont
 
 ## 2027-01
 
+### Added
+
+- Camera and lens in the concert photo captions.
+
 ### Changed
 
 - New text and preview image for Driver Log in the portfolio.
+
+### Fixed
+
+- Dates of the May 11, 2025 show at Carioca Club and of Massarifest 2025 in the concert photo captions.
 
 ## 2026-12
 
