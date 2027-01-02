@@ -81,11 +81,13 @@ label: { en: "A record", pt: "Um disco" }
      title: "Ludovic",
      image: "ludovic-1.jpg",
      location: "Desgosto",
-     date: "2026-12-18"
+     date: "2026-12-18",
+     camera: "Canon EOS Rebel T3",
+     lens: "50mm f/1.8"
    }
    ```
 
-`image` must match the filename exactly, including upper and lower case, and be used only once. `date` is `YYYY-MM-DD`. `location` and `date` are optional. Order does not matter.
+`image` must match the filename exactly, including upper and lower case, and be used only once. `date` is `YYYY-MM-DD`. `location`, `date`, `camera` and `lens` are optional, and the caption leaves out whatever is missing. Order does not matter.
 
 ### Add a portfolio project
 
