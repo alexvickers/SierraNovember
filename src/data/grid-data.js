@@ -9,25 +9,25 @@ export const gridData = [
     title: "Escalpo",
     image: "escalpo-1.jpg",
     location: "Carioca Club",
-    date: "2025-05-12"
+    date: "2025-05-11"
   },
   {
     title: "Escalpo",
     image: "escalpo-2.jpg",
     location: "Carioca Club",
-    date: "2025-05-12"
+    date: "2025-05-11"
   },
   {
     title: "The Exploited",
     image: "exploited-1.jpg",
     location: "Carioca Club",
-    date: "2025-05-12"
+    date: "2025-05-11"
   },
   {
     title: "The Exploited",
     image: "exploited-3.jpg",
     location: "Carioca Club",
-    date: "2025-05-12"
+    date: "2025-05-11"
   },
   {
     title: "Paira",
@@ -39,19 +39,19 @@ export const gridData = [
     title: "Punho de Mahin",
     image: "punho-de-mahin-2.jpg",
     location: "Carioca Club",
-    date: "2025-05-12"
+    date: "2025-05-11"
   },
   {
     title: "Punho de Mahin",
     image: "punho-de-mahin-4.jpg",
     location: "Carioca Club",
-    date: "2025-05-12"
+    date: "2025-05-11"
   },
   {
     title: "Ratos de Porão",
     image: "ratos-de-porao-1.jpg",
     location: "Carioca Club",
-    date: "2025-06-23",
+    date: "2025-05-11",
     camera: "Canon EOS Rebel T3",
     lens: "18-55mm"
   },
@@ -59,7 +59,7 @@ export const gridData = [
     title: "The Chisel",
     image: "the-chisel-3.jpg",
     location: "Carioca Club",
-    date: "2025-05-12"
+    date: "2025-05-11"
   },
   {
     title: "Violeta de Outono",

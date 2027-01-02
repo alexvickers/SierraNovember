@@ -14,6 +14,10 @@ The site is published on every merge into `main`, so changes are grouped by mont
 
 - New text and preview image for Driver Log in the portfolio.
 
+### Fixed
+
+- Date of the May 11, 2025 show at Carioca Club in the concert photo captions.
+
 ## 2026-12
 
 ### Added
