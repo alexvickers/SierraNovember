@@ -121,13 +121,14 @@ const portfolioData = [
       "rest",
       "tailwind",
       "sass",
+      "vercel"
     ],
   },
   {
     title: "Driver Log",
     description: {
-      en: "Driver Log is a mobile-first PWA I built to see what rideshare driving really pays. I log shifts and expenses, and the dashboard shows net profit, net per hour, cost per km, and fuel economy. It's a static Next.js and TypeScript app in English and Brazilian Portuguese that works offline without an account, with optional cloud sync through Supabase. Built in collaboration with Claude, Anthropic's AI assistant; I made the product decisions, tested, and deployed it.",
-      pt: "O Driver Log é um PWA mobile-first que criei para descobrir quanto dirigir por aplicativo realmente rende. Eu registro turnos e despesas, e o painel mostra lucro líquido, ganho líquido por hora, custo por km e consumo de combustível. É um app estático em Next.js e TypeScript, em inglês e português, que funciona off-line e sem conta, com sincronização opcional na nuvem pelo Supabase. Feito em colaboração com o Claude, o assistente de IA da Anthropic; eu tomei as decisões de produto, testei e publiquei.",
+      en: "Driver Log is a mobile-first PWA I built to see what rideshare driving really pays. I log shifts and expenses, and the dashboard shows net profit, net per hour, cost per km, and fuel economy. It's a static Next.js and TypeScript app in English and Brazilian Portuguese that works offline without an account, with optional cloud sync through Supabase. Built in collaboration with Claude; I made the product decisions, tested, and deployed it.",
+      pt: "O Driver Log é um PWA mobile-first que criei para descobrir quanto dirigir por aplicativo realmente rende. Eu registro turnos e despesas, e o painel mostra lucro líquido, ganho líquido por hora, custo por km e consumo de combustível. É um app estático em Next.js e TypeScript, em inglês e português, que funciona off-line e sem conta, com sincronização opcional na nuvem pelo Supabase. Feito em colaboração com o Claude; eu tomei as decisões de produto, testei e publiquei.",
     },
     image: (
       <StaticImage
@@ -146,7 +147,7 @@ const portfolioData = [
     title: "Under Floripa",
     description: {
       en: "I designed and built Under Floripa, an independent music and culture website, with a custom WordPress theme and plugins. The latest redesign, done in collaboration with Claude, gave it a new look, album reviews you can filter by genre or sort by score, and a concert agenda you can browse by city or weekend. Behind the scenes, AI tools import events from ticketing sites, proofread to our house style and turn posts into Instagram carousels. I also lead content strategy and write reviews and features.",
-      pt: "Projetei e desenvolvi o Under Floripa, um site independente de música e cultura, com tema e plugins WordPress próprios. A reformulação mais recente, feita em colaboração com o Claude, trouxe um visual novo, resenhas de discos que dá para filtrar por gênero ou ordenar por nota e uma agenda de shows por cidade ou fim de semana. Nos bastidores, ferramentas com IA importam eventos de sites de ingressos, revisam textos conforme o nosso manual de estilo e transformam posts em carrosséis para o Instagram. Também cuido da estratégia de conteúdo e escrevo resenhas e reportagens.",
+      pt: "Projetei e desenvolvi o Under Floripa, um site independente de música e cultura, com tema e plugins WordPress próprios. A reformulação mais recente, feita em colaboração com o Claude, trouxe um visual novo, filtros por gênereo para resenhas de discos, ou ordenação por nota e uma agenda de shows por cidade ou fim de semana. Nos bastidores, ferramentas com IA importam eventos de sites de ingressos, revisam textos conforme o nosso manual de estilo e transformam posts em carrosséis para o Instagram. Também cuido da estratégia de conteúdo e escrevo resenhas e reportagens.",
     },
     image: (
       <StaticImage
@@ -164,8 +165,8 @@ const portfolioData = [
   {
     title: "Sierra November",
     description: {
-      en: "My personal site, and the one you're looking at now. It started out as a developer portfolio. These days it leads with my English lessons, alongside my concert photos and an About page laid out like a record sleeve. It's a static Gatsby site in English and Brazilian Portuguese, with no CMS and no backend. The latest overhaul was done in collaboration with Claude, Anthropic's AI assistant.",
-      pt: "Meu site pessoal, este que você está vendo agora. Ele começou como um portfólio de desenvolvedor. Hoje, o destaque são as minhas aulas de inglês, ao lado das minhas fotos de shows e de uma página Sobre mim com cara de capa de disco. É um site estático em Gatsby, em inglês e português, sem CMS e sem back-end. A reformulação mais recente foi feita em colaboração com o Claude, o assistente de IA da Anthropic.",
+      en: "My personal site, and the one you're looking at now. It started out as a developer portfolio. These days it leads with my English lessons, alongside my concert photos and an About page laid out like a record sleeve. It's a static Gatsby site in English and Brazilian Portuguese, with no CMS and no backend. The latest overhaul was done in collaboration with Claude.",
+      pt: "Meu site pessoal, este que você está vendo agora. Ele começou como um portfólio de desenvolvedor. Hoje, o destaque são as minhas aulas de inglês, ao lado das minhas fotos de shows e de uma página Sobre mim com cara de capa de disco. É um site estático em Gatsby, em inglês e português, sem CMS e sem back-end. A reformulação mais recente foi feita em colaboração com o Claude.",
     },
     image: (
       <StaticImage
@@ -177,16 +178,7 @@ const portfolioData = [
       />
     ),
     github: "https://github.com/alexvickers/SierraNovember",
-    tags: [
-      "gatsby",
-      "react",
-      "javascript",
-      "bootstrap",
-      "sass",
-      "graphql",
-      "netlify",
-      "claude",
-    ],
+    tags: ["gatsby", "react", "javascript", "bootstrap", "sass", "graphql", "netlify", "claude"],
   },
 ];
 
